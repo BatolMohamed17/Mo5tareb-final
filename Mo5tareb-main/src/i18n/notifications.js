@@ -1,0 +1,63 @@
+// Words for the notifications window (the bell in the top bar). Arabic and English must have the same keys.
+// The text of each notification is under items[<key>]; the server sends the key and the {placeholders} (params).
+
+export const notificationsText = {
+  ar: {
+    notifications: {
+      title: "الإشعارات",
+      unread: "{n} جديد",
+      markAll: "تحديد الكل كمقروء",
+      clear: "مسح الإشعارات",
+      new: "جديد",
+      empty: { title: "لا توجد إشعارات", text: "أنت على اطلاع بكل شيء. سنخبرك هنا عندما يحدث جديد." },
+      items: {
+        "docs-approved": { title: "تمت الموافقة على {kind}", text: "راجع حسابك لمعرفة حالة التوثيق." },
+        "docs-rejected": { title: "تم رفض {kind}", text: "السبب: {reason} يمكنك رفع مستند جديد من لوحة التحكم." },
+        "docs-ai-reupload": { title: "يرجى رفع {kind} مرة أخرى", text: "{reason} ارفع صورة أوضح من لوحة التحكم. تبقّت لك {left} محاولات للفحص التلقائي، وبعدها سيراجع المشرف المستند بنفسه." },
+        "admin-suspicious-document": { title: "مستند مشتبه به", text: "{name} رفع مستندًا لم يجتز الفحص التلقائي أكثر من مرة. راجعه بعناية." },
+        "listing-approved": { title: "تمت الموافقة على إعلانك", text: "إعلانك «{title}» أصبح ظاهرًا للطلاب." },
+        "listing-rejected": { title: "لم تتم الموافقة على إعلانك", text: "«{title}» · السبب: {reason}" },
+        "listing-suspended": { title: "تم إيقاف إعلانك", text: "«{title}» · السبب: {reason}" },
+        "roommate-request": { title: "{name} أرسل لك طلب تعارف", text: "اطّلع على الملف الشخصي ثم قرّر." },
+        "roommate-accepted": { title: "{name} قبل طلبك", text: "يمكنكما الآن التواصل لتنسيق السكن." },
+        "roommate-declined": { title: "{name} اعتذر عن طلبك", text: "يمكنك البحث عن زملاء آخرين." },
+        "admin-new-verification": { title: "مستندات جديدة بانتظار المراجعة", text: "{name} رفع مستندات للتوثيق." },
+        "admin-new-listing": { title: "إعلان جديد بانتظار الموافقة", text: "«{title}»" },
+        "admin-new-report": { title: "تم الإبلاغ عن إعلان", text: "«{title}» يحتاج إلى مراجعة." },
+        "listing-auto-suspended": { title: "تم إيقاف إعلانك مؤقتًا", text: "«{title}» · وصلت إليه ٣ بلاغات من أشخاص مختلفين خلال ٣٠ يومًا. سيراجعه فريق الإشراف." },
+        "listing-restored": { title: "عاد إعلانك للظهور", text: "«{title}» · راجع فريق الإشراف البلاغات وأعاد الإعلان." },
+        "admin-listing-auto-suspended": { title: "تم إيقاف إعلان تلقائيًا", text: "«{title}» وصلته ٣ بلاغات من أشخاص مختلفين. راجع البلاغات." },
+      },
+      kinds: { national: "بطاقتك الشخصية", student: "كارنيه الجامعة" },
+    },
+  },
+  en: {
+    notifications: {
+      title: "Notifications",
+      unread: "{n} new",
+      markAll: "Mark all as read",
+      clear: "Clear notifications",
+      new: "New",
+      empty: { title: "No notifications", text: "You’re all caught up. We’ll tell you here when something new happens." },
+      items: {
+        "docs-approved": { title: "Your {kind} was approved", text: "Check your account to see your verification status." },
+        "docs-rejected": { title: "Your {kind} was rejected", text: "Reason: {reason} You can upload a new document from your dashboard." },
+        "docs-ai-reupload": { title: "Please upload your {kind} again", text: "{reason} Upload a clearer file from your dashboard. You have {left} automatic re-checks left; after that an admin will review it by hand." },
+        "admin-suspicious-document": { title: "Suspicious document", text: "{name} uploaded a document that failed the automatic check more than once. Please look carefully." },
+        "listing-approved": { title: "Your listing was approved", text: "“{title}” is now visible to students." },
+        "listing-rejected": { title: "Your listing was not approved", text: "“{title}” · Reason: {reason}" },
+        "listing-suspended": { title: "Your listing was suspended", text: "“{title}” · Reason: {reason}" },
+        "roommate-request": { title: "{name} sent you a roommate request", text: "Take a look at their profile, then decide." },
+        "roommate-accepted": { title: "{name} accepted your request", text: "You can now get in touch to plan your home together." },
+        "roommate-declined": { title: "{name} declined your request", text: "You can look for other roommates." },
+        "admin-new-verification": { title: "New documents waiting for review", text: "{name} uploaded documents for verification." },
+        "admin-new-listing": { title: "New listing waiting for approval", text: "“{title}”" },
+        "admin-new-report": { title: "A listing was reported", text: "“{title}” needs your review." },
+        "listing-auto-suspended": { title: "Your listing was paused", text: "“{title}” received reports from 3 different people within 30 days. Our team will review it." },
+        "listing-restored": { title: "Your listing is back online", text: "“{title}” · Our team checked the reports and restored the listing." },
+        "admin-listing-auto-suspended": { title: "A listing was suspended automatically", text: "“{title}” got reports from 3 different people. Please review them." },
+      },
+      kinds: { national: "National ID", student: "University Student ID" },
+    },
+  },
+};

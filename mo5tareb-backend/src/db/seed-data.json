@@ -1,0 +1,5324 @@
+{
+  "landlords": [
+    {
+      "id": "salma",
+      "img": "owner",
+      "verified": true,
+      "since": 2024,
+      "properties": 4,
+      "phone": "+20 100 555 0142",
+      "ar": {
+        "name": "سلمى حسن",
+        "bio": "مالكة عقارات تؤجّر غرفًا للطالبات بالقرب من جامعة العاصمة في حلوان. تهتم بنظافة المكان وراحة السكان.",
+        "response": "عادةً ترد خلال ساعتين"
+      },
+      "en": {
+        "name": "Salma Hassan",
+        "bio": "A landowner who rents rooms to female students near Capital University in Helwan. She cares about a clean, comfortable home for everyone living there.",
+        "response": "Usually responds within 2 hours"
+      }
+    },
+    {
+      "id": "mahmoud",
+      "img": "",
+      "verified": true,
+      "since": 2023,
+      "properties": 3,
+      "phone": "+20 100 555 0177",
+      "ar": {
+        "name": "محمود فتحي",
+        "bio": "يؤجّر غرفًا وشققًا للطلاب في حلوان وعين حلوان منذ سنوات، ويحرص على وضوح الإيجار والشروط.",
+        "response": "عادةً يرد خلال يوم"
+      },
+      "en": {
+        "name": "Mahmoud Fathy",
+        "bio": "Has rented rooms and flats to male students in Helwan and Ain Helwan for years, with clear rent and rules.",
+        "response": "Usually responds within a day"
+      }
+    },
+    {
+      "id": "dina",
+      "img": "",
+      "verified": true,
+      "since": 2025,
+      "properties": 3,
+      "phone": "+20 100 555 0193",
+      "ar": {
+        "name": "دينا سمير",
+        "bio": "مالكة شقق في حلوان وحدائق حلوان، تفضّل التعامل الواضح والمحترم مع الطلاب.",
+        "response": "عادةً ترد خلال ٣ ساعات"
+      },
+      "en": {
+        "name": "Dina Samir",
+        "bio": "Owns flats in Helwan and Hadayek Helwan and prefers clear, respectful dealings with students.",
+        "response": "Usually responds within 3 hours"
+      }
+    },
+    {
+      "id": "tarek",
+      "img": "",
+      "verified": false,
+      "since": 2026,
+      "properties": 2,
+      "phone": "+20 100 555 0108",
+      "ar": {
+        "name": "طارق نبيل",
+        "bio": "مالك جديد على المنصة يؤجّر شققًا وغرفًا قرب جامعة العاصمة.",
+        "response": "عادةً يرد خلال ٥ ساعات"
+      },
+      "en": {
+        "name": "Tarek Nabil",
+        "bio": "A new landowner on the platform with flats and rooms near Capital University.",
+        "response": "Usually responds within 5 hours"
+      }
+    },
+    {
+      "id": "hany",
+      "img": "",
+      "verified": true,
+      "since": 2025,
+      "properties": 10,
+      "phone": "+20 100 555 0201",
+      "ar": {
+        "name": "هاني فؤاد",
+        "bio": "تؤجّر سكنًا للطلاب بالقرب من جامعة القاهرة.",
+        "response": "عادةً يتم الرد خلال يوم"
+      },
+      "en": {
+        "name": "Hany Fouad",
+        "bio": "Rents student homes near Cairo University.",
+        "response": "Usually replies within a day"
+      }
+    },
+    {
+      "id": "amira",
+      "img": "",
+      "verified": true,
+      "since": 2025,
+      "properties": 10,
+      "phone": "+20 100 555 0202",
+      "ar": {
+        "name": "أميرة سامي",
+        "bio": "تؤجّر سكنًا للطلاب بالقرب من جامعة عين شمس.",
+        "response": "عادةً يتم الرد خلال يوم"
+      },
+      "en": {
+        "name": "Amira Samy",
+        "bio": "Rents student homes near Ain Shams University.",
+        "response": "Usually replies within a day"
+      }
+    },
+    {
+      "id": "sherif",
+      "img": "",
+      "verified": true,
+      "since": 2025,
+      "properties": 10,
+      "phone": "+20 100 555 0203",
+      "ar": {
+        "name": "شريف عادل",
+        "bio": "تؤجّر سكنًا للطلاب بالقرب من جامعة الإسكندرية.",
+        "response": "عادةً يتم الرد خلال يوم"
+      },
+      "en": {
+        "name": "Sherif Adel",
+        "bio": "Rents student homes near Alexandria University.",
+        "response": "Usually replies within a day"
+      }
+    },
+    {
+      "id": "khaled",
+      "img": "",
+      "verified": true,
+      "since": 2025,
+      "properties": 10,
+      "phone": "+20 100 555 0204",
+      "ar": {
+        "name": "خالد منصور",
+        "bio": "تؤجّر سكنًا للطلاب بالقرب من جامعة الأزهر.",
+        "response": "عادةً يتم الرد خلال يوم"
+      },
+      "en": {
+        "name": "Khaled Mansour",
+        "bio": "Rents student homes near Al-Azhar University.",
+        "response": "Usually replies within a day"
+      }
+    },
+    {
+      "id": "noha",
+      "img": "",
+      "verified": true,
+      "since": 2025,
+      "properties": 10,
+      "phone": "+20 100 555 0205",
+      "ar": {
+        "name": "نهى إبراهيم",
+        "bio": "تؤجّر سكنًا للطلاب بالقرب من جامعة المنصورة.",
+        "response": "عادةً يتم الرد خلال يوم"
+      },
+      "en": {
+        "name": "Noha Ibrahim",
+        "bio": "Rents student homes near Mansoura University.",
+        "response": "Usually replies within a day"
+      }
+    }
+  ],
+  "listings": [
+    {
+      "id": "cap-01",
+      "uni": 5,
+      "landlord": 1,
+      "price": 3200,
+      "deposit": 3200,
+      "gender": "men",
+      "room": "private",
+      "amenities": [
+        "wifi",
+        "ac",
+        "fan",
+        "furnished",
+        "kitchen"
+      ],
+      "by": "walk",
+      "walk": 3,
+      "metro": 6,
+      "shop": 2,
+      "lat": 29.85201,
+      "lng": 31.34375,
+      "photos": [
+        1,
+        2,
+        0
+      ],
+      "added": "2026-12-09T09:00:00.000Z",
+      "residents": 3,
+      "floor": 2,
+      "elevator": false,
+      "minStay": 3,
+      "internetWater": true,
+      "electricity": "shared",
+      "rules": [
+        "midnight",
+        "cleaning",
+        "noGuests"
+      ],
+      "governorate": "cairo",
+      "district": "around-capital",
+      "street": "شارع الكلية",
+      "ar": {
+        "title": "غرفة خاصة واسعة قرب جامعة العاصمة",
+        "area": "محيط جامعة العاصمة، حلوان",
+        "address": "شارع الكلية، محيط جامعة العاصمة، القاهرة · موقع تقريبي",
+        "headline": "سعر مناسب وموقع ممتاز",
+        "desc": "غرفة خاصة واسعة للطلاب في شقة يسكنها 3 طلاب، مع مطبخ وحمّام مشتركين. مفروشة وبها واي فاي، تكييف، مروحة ومطبخ للاستخدام. تبعد حوالي 3 دقائق سيرًا عن كلية الهندسة بجامعة العاصمة. الدور 2.",
+        "stop": "موقف الجامعة"
+      },
+      "en": {
+        "title": "Spacious private room near Capital University",
+        "area": "Around Capital University, Helwan",
+        "address": "Faculty Street, Around Capital University, Cairo · approximate location",
+        "headline": "A fair price in a great spot",
+        "desc": "A spacious private room for male students in an apartment shared by 3 students, with a shared kitchen and bathroom. It is furnished, with Wi-Fi, air conditioning, a fan and kitchen access. About 3 minutes on foot from the Faculty of Engineering at Capital University. Floor 2.",
+        "stop": "University bus stop"
+      }
+    },
+    {
+      "id": "cap-02",
+      "uni": 5,
+      "landlord": 1,
+      "price": 1700,
+      "deposit": 850,
+      "gender": "men",
+      "room": "shared",
+      "amenities": [
+        "wifi",
+        "fan",
+        "furnished",
+        "kitchen"
+      ],
+      "by": "walk",
+      "walk": 3,
+      "metro": 3,
+      "shop": 2,
+      "lat": 29.85246,
+      "lng": 31.33992,
+      "photos": [
+        2,
+        0,
+        1
+      ],
+      "added": "2026-12-06T09:00:00.000Z",
+      "residents": 4,
+      "floor": 1,
+      "elevator": false,
+      "minStay": 3,
+      "internetWater": true,
+      "electricity": "shared",
+      "rules": [
+        "noGuests",
+        "midnight",
+        "quiet"
+      ],
+      "governorate": "cairo",
+      "district": "around-capital",
+      "street": "شارع المحطة",
+      "ar": {
+        "title": "سرير في غرفة مشتركة قرب جامعة العاصمة",
+        "area": "محيط جامعة العاصمة، حلوان",
+        "address": "شارع المحطة، محيط جامعة العاصمة، القاهرة · موقع تقريبي",
+        "headline": "ابدأ يومك الجامعي بسهولة",
+        "desc": "سرير في غرفة لطالبين، بسريرين وخزانتين منفصلتين، داخل شقة نظيفة ومنظمة. مفروشة وبها واي فاي، مروحة ومطبخ للاستخدام. تبعد حوالي 3 دقائق سيرًا عن كلية الهندسة بجامعة العاصمة. الدور 1.",
+        "stop": "موقف الجامعة"
+      },
+      "en": {
+        "title": "Shared room bed near Capital University",
+        "area": "Around Capital University, Helwan",
+        "address": "El Mahatta Street, Around Capital University, Cairo · approximate location",
+        "headline": "An easy start to your university day",
+        "desc": "A bed in a room for two male students, with two beds and two separate wardrobes, inside a tidy apartment. It is furnished, with Wi-Fi, a fan and kitchen access. About 3 minutes on foot from the Faculty of Engineering at Capital University. Floor 1.",
+        "stop": "University bus stop"
+      }
+    },
+    {
+      "id": "cap-03",
+      "uni": 5,
+      "landlord": 0,
+      "price": 3500,
+      "deposit": 3500,
+      "gender": "women",
+      "room": "private",
+      "amenities": [
+        "wifi",
+        "ac",
+        "fan",
+        "furnished",
+        "laundry",
+        "kitchen"
+      ],
+      "by": "walk",
+      "walk": 4,
+      "metro": 6,
+      "shop": 2,
+      "lat": 29.84958,
+      "lng": 31.34531,
+      "photos": [
+        0,
+        1,
+        2
+      ],
+      "added": "2026-12-10T09:00:00.000Z",
+      "residents": 3,
+      "floor": 3,
+      "elevator": true,
+      "minStay": 3,
+      "internetWater": true,
+      "electricity": "shared",
+      "rules": [
+        "noPets",
+        "noSmoking",
+        "noGuests"
+      ],
+      "governorate": "cairo",
+      "district": "around-capital",
+      "street": "شارع الأمل",
+      "ar": {
+        "title": "غرفة خاصة هادئة قرب جامعة العاصمة",
+        "area": "محيط جامعة العاصمة، حلوان",
+        "address": "شارع الأمل، محيط جامعة العاصمة، القاهرة · موقع تقريبي",
+        "headline": "سكن نظيف وآمن",
+        "desc": "غرفة خاصة هادئة للطالبات في شقة يسكنها 3 طالبات، مع مطبخ وحمّام مشتركين. مفروشة وبها واي فاي، تكييف، مروحة، غسالة ومطبخ للاستخدام. تبعد حوالي 4 دقائق سيرًا عن كلية الهندسة بجامعة العاصمة. الدور 3، وبالعمارة مصعد.",
+        "stop": "موقف الجامعة"
+      },
+      "en": {
+        "title": "Quiet private room near Capital University",
+        "area": "Around Capital University, Helwan",
+        "address": "El Amal Street, Around Capital University, Cairo · approximate location",
+        "headline": "A clean and safe home",
+        "desc": "A quiet private room for female students in an apartment shared by 3 students, with a shared kitchen and bathroom. It is furnished, with Wi-Fi, air conditioning, a fan, a washing machine and kitchen access. About 4 minutes on foot from the Faculty of Engineering at Capital University. Floor 3, with a lift in the building.",
+        "stop": "University bus stop"
+      }
+    },
+    {
+      "id": "cap-04",
+      "uni": 5,
+      "landlord": 2,
+      "price": 6800,
+      "deposit": 6800,
+      "gender": "any",
+      "room": "entire",
+      "amenities": [
+        "wifi",
+        "ac",
+        "furnished",
+        "laundry",
+        "kitchen"
+      ],
+      "by": "walk",
+      "walk": 3,
+      "metro": 3,
+      "shop": 2,
+      "lat": 29.84886,
+      "lng": 31.34137,
+      "photos": [
+        1,
+        2,
+        0
+      ],
+      "added": "2026-12-03T09:00:00.000Z",
+      "residents": 4,
+      "floor": 4,
+      "elevator": true,
+      "minStay": 6,
+      "internetWater": true,
+      "electricity": "shared",
+      "rules": [
+        "noSmoking",
+        "quiet",
+        "cleaning"
+      ],
+      "governorate": "cairo",
+      "district": "around-capital",
+      "street": "شارع الجامعة",
+      "ar": {
+        "title": "شقة كاملة نظيفة قرب جامعة العاصمة",
+        "area": "محيط جامعة العاصمة، حلوان",
+        "address": "شارع الجامعة، محيط جامعة العاصمة، القاهرة · موقع تقريبي",
+        "headline": "بيت مريح للطلاب",
+        "desc": "شقة كاملة نظيفة من 3 غرف نوم وصالة ومطبخ، مناسبة لمجموعة من 4 أصدقاء من الطلاب والطالبات. مفروشة وبها واي فاي، تكييف، غسالة ومطبخ للاستخدام. تبعد حوالي 3 دقائق سيرًا عن كلية الهندسة بجامعة العاصمة. الدور 4، وبالعمارة مصعد.",
+        "stop": "موقف الجامعة"
+      },
+      "en": {
+        "title": "Clean full apartment near Capital University",
+        "area": "Around Capital University, Helwan",
+        "address": "University Street, Around Capital University, Cairo · approximate location",
+        "headline": "A comfortable student home",
+        "desc": "A clean apartment with 3 bedrooms, a living room and a kitchen, good for a group of 4 student friends. It is furnished, with Wi-Fi, air conditioning, a washing machine and kitchen access. About 3 minutes on foot from the Faculty of Engineering at Capital University. Floor 4, with a lift in the building.",
+        "stop": "University bus stop"
+      }
+    },
+    {
+      "id": "cap-05",
+      "uni": 5,
+      "landlord": 0,
+      "price": 1900,
+      "deposit": 950,
+      "gender": "women",
+      "room": "shared",
+      "amenities": [
+        "wifi",
+        "ac",
+        "fan",
+        "furnished",
+        "kitchen"
+      ],
+      "by": "walk",
+      "walk": 6,
+      "metro": 6,
+      "shop": 2,
+      "lat": 29.85309,
+      "lng": 31.34655,
+      "photos": [
+        2,
+        0,
+        1
+      ],
+      "added": "2026-12-08T09:00:00.000Z",
+      "residents": 4,
+      "floor": 2,
+      "elevator": false,
+      "minStay": 3,
+      "internetWater": true,
+      "electricity": "shared",
+      "rules": [
+        "noPets",
+        "noSmoking",
+        "noGuests"
+      ],
+      "governorate": "cairo",
+      "district": "around-capital",
+      "street": "شارع الكلية",
+      "ar": {
+        "title": "سرير في غرفة مشتركة قرب جامعة العاصمة",
+        "area": "محيط جامعة العاصمة، حلوان",
+        "address": "شارع الكلية، محيط جامعة العاصمة، القاهرة · موقع تقريبي",
+        "headline": "قريب من كل ما تحتاجه",
+        "desc": "سرير في غرفة لطالبتين، بسريرين وخزانتين منفصلتين، داخل شقة نظيفة ومنظمة. مفروشة وبها واي فاي، تكييف، مروحة ومطبخ للاستخدام. تبعد حوالي 6 دقائق سيرًا عن كلية الهندسة بجامعة العاصمة. الدور 2.",
+        "stop": "موقف الجامعة"
+      },
+      "en": {
+        "title": "Shared room bed near Capital University",
+        "area": "Around Capital University, Helwan",
+        "address": "Faculty Street, Around Capital University, Cairo · approximate location",
+        "headline": "Close to everything you need",
+        "desc": "A bed in a room for two female students, with two beds and two separate wardrobes, inside a tidy apartment. It is furnished, with Wi-Fi, air conditioning, a fan and kitchen access. About 6 minutes on foot from the Faculty of Engineering at Capital University. Floor 2.",
+        "stop": "University bus stop"
+      }
+    },
+    {
+      "id": "cap-06",
+      "uni": 5,
+      "landlord": 1,
+      "price": 2900,
+      "deposit": 2900,
+      "gender": "men",
+      "room": "private",
+      "amenities": [
+        "wifi",
+        "fan",
+        "furnished",
+        "kitchen"
+      ],
+      "by": "walk",
+      "walk": 5,
+      "metro": 3,
+      "shop": 2,
+      "lat": 29.85039,
+      "lng": 31.33857,
+      "photos": [
+        0,
+        1,
+        2
+      ],
+      "added": "2026-11-28T09:00:00.000Z",
+      "residents": 2,
+      "floor": 1,
+      "elevator": false,
+      "minStay": 3,
+      "internetWater": true,
+      "electricity": "shared",
+      "rules": [
+        "midnight",
+        "quiet",
+        "noGuests"
+      ],
+      "governorate": "cairo",
+      "district": "around-capital",
+      "street": "شارع المحطة",
+      "ar": {
+        "title": "غرفة خاصة مشمسة قرب جامعة العاصمة",
+        "area": "محيط جامعة العاصمة، حلوان",
+        "address": "شارع المحطة، محيط جامعة العاصمة، القاهرة · موقع تقريبي",
+        "headline": "مكان هادئ للمذاكرة",
+        "desc": "غرفة خاصة مشمسة للطلاب في شقة يسكنها 2 طلاب، مع مطبخ وحمّام مشتركين. مفروشة وبها واي فاي، مروحة ومطبخ للاستخدام. تبعد حوالي 5 دقائق سيرًا عن كلية الهندسة بجامعة العاصمة. الدور 1.",
+        "stop": "موقف الجامعة"
+      },
+      "en": {
+        "title": "Sunny private room near Capital University",
+        "area": "Around Capital University, Helwan",
+        "address": "El Mahatta Street, Around Capital University, Cairo · approximate location",
+        "headline": "A calm place to study",
+        "desc": "A sunny private room for male students in an apartment shared by 2 students, with a shared kitchen and bathroom. It is furnished, with Wi-Fi, a fan and kitchen access. About 5 minutes on foot from the Faculty of Engineering at Capital University. Floor 1.",
+        "stop": "University bus stop"
+      }
+    },
+    {
+      "id": "cap-07",
+      "uni": 5,
+      "landlord": 2,
+      "price": 3800,
+      "deposit": 3800,
+      "gender": "women",
+      "room": "private",
+      "amenities": [
+        "wifi",
+        "ac",
+        "furnished",
+        "laundry",
+        "kitchen"
+      ],
+      "by": "walk",
+      "walk": 5,
+      "metro": 6,
+      "shop": 2,
+      "lat": 29.85461,
+      "lng": 31.34282,
+      "photos": [
+        1,
+        2,
+        0
+      ],
+      "added": "2026-12-07T09:00:00.000Z",
+      "residents": 3,
+      "floor": 5,
+      "elevator": true,
+      "minStay": 3,
+      "internetWater": true,
+      "electricity": "included",
+      "rules": [
+        "quiet",
+        "noSmoking",
+        "noPets"
+      ],
+      "governorate": "cairo",
+      "district": "around-capital",
+      "street": "شارع الأمل",
+      "ar": {
+        "title": "غرفة خاصة مريحة قرب جامعة العاصمة",
+        "area": "محيط جامعة العاصمة، حلوان",
+        "address": "شارع الأمل، محيط جامعة العاصمة، القاهرة · موقع تقريبي",
+        "headline": "سعر مناسب وموقع ممتاز",
+        "desc": "غرفة خاصة مريحة للطالبات في شقة يسكنها 3 طالبات، مع مطبخ وحمّام مشتركين. مفروشة وبها واي فاي، تكييف، غسالة ومطبخ للاستخدام. تبعد حوالي 5 دقائق سيرًا عن كلية الهندسة بجامعة العاصمة. الدور 5، وبالعمارة مصعد.",
+        "stop": "موقف الجامعة"
+      },
+      "en": {
+        "title": "Comfortable private room near Capital University",
+        "area": "Around Capital University, Helwan",
+        "address": "El Amal Street, Around Capital University, Cairo · approximate location",
+        "headline": "A fair price in a great spot",
+        "desc": "A comfortable private room for female students in an apartment shared by 3 students, with a shared kitchen and bathroom. It is furnished, with Wi-Fi, air conditioning, a washing machine and kitchen access. About 5 minutes on foot from the Faculty of Engineering at Capital University. Floor 5, with a lift in the building.",
+        "stop": "University bus stop"
+      }
+    },
+    {
+      "id": "cap-08",
+      "uni": 5,
+      "landlord": 3,
+      "price": 5600,
+      "deposit": 5600,
+      "gender": "men",
+      "room": "entire",
+      "amenities": [
+        "wifi",
+        "fan",
+        "furnished",
+        "kitchen"
+      ],
+      "by": "walk",
+      "walk": 7,
+      "metro": 3,
+      "shop": 2,
+      "lat": 29.85354,
+      "lng": 31.33723,
+      "photos": [
+        2,
+        0,
+        1
+      ],
+      "added": "2026-11-22T09:00:00.000Z",
+      "residents": 4,
+      "floor": 2,
+      "elevator": false,
+      "minStay": 6,
+      "internetWater": true,
+      "electricity": "shared",
+      "rules": [
+        "cleaning",
+        "noSmoking",
+        "noPets"
+      ],
+      "governorate": "cairo",
+      "district": "around-capital",
+      "street": "شارع الجامعة",
+      "ar": {
+        "title": "شقة كاملة مفروشة قرب جامعة العاصمة",
+        "area": "محيط جامعة العاصمة، حلوان",
+        "address": "شارع الجامعة، محيط جامعة العاصمة، القاهرة · موقع تقريبي",
+        "headline": "ابدأ يومك الجامعي بسهولة",
+        "desc": "شقة كاملة مفروشة من 3 غرف نوم وصالة ومطبخ، مناسبة لمجموعة من 4 طلاب. مفروشة وبها واي فاي، مروحة ومطبخ للاستخدام. تبعد حوالي 7 دقائق سيرًا عن كلية الهندسة بجامعة العاصمة. الدور 2.",
+        "stop": "موقف الجامعة"
+      },
+      "en": {
+        "title": "Furnished full apartment near Capital University",
+        "area": "Around Capital University, Helwan",
+        "address": "University Street, Around Capital University, Cairo · approximate location",
+        "headline": "An easy start to your university day",
+        "desc": "A furnished apartment with 3 bedrooms, a living room and a kitchen, good for a group of 4 male students. It is furnished, with Wi-Fi, a fan and kitchen access. About 7 minutes on foot from the Faculty of Engineering at Capital University. Floor 2.",
+        "stop": "University bus stop"
+      }
+    },
+    {
+      "id": "cap-09",
+      "uni": 5,
+      "landlord": 3,
+      "price": 1600,
+      "deposit": 800,
+      "gender": "men",
+      "room": "shared",
+      "amenities": [
+        "wifi",
+        "fan",
+        "kitchen"
+      ],
+      "by": "walk",
+      "walk": 7,
+      "metro": 6,
+      "shop": 2,
+      "lat": 29.85066,
+      "lng": 31.34759,
+      "photos": [
+        0,
+        1,
+        2
+      ],
+      "added": "2026-12-01T09:00:00.000Z",
+      "residents": 5,
+      "floor": 3,
+      "elevator": false,
+      "minStay": 3,
+      "internetWater": true,
+      "electricity": "shared",
+      "rules": [
+        "noSmoking",
+        "quiet",
+        "noGuests"
+      ],
+      "governorate": "cairo",
+      "district": "around-capital",
+      "street": "شارع الكلية",
+      "ar": {
+        "title": "سرير في غرفة مشتركة قرب جامعة العاصمة",
+        "area": "محيط جامعة العاصمة، حلوان",
+        "address": "شارع الكلية، محيط جامعة العاصمة، القاهرة · موقع تقريبي",
+        "headline": "سكن نظيف وآمن",
+        "desc": "سرير في غرفة لطالبين، بسريرين وخزانتين منفصلتين، داخل شقة نظيفة ومنظمة. بها واي فاي، مروحة ومطبخ للاستخدام. تبعد حوالي 7 دقائق سيرًا عن كلية الهندسة بجامعة العاصمة. الدور 3.",
+        "stop": "موقف الجامعة"
+      },
+      "en": {
+        "title": "Shared room bed near Capital University",
+        "area": "Around Capital University, Helwan",
+        "address": "Faculty Street, Around Capital University, Cairo · approximate location",
+        "headline": "A clean and safe home",
+        "desc": "A bed in a room for two male students, with two beds and two separate wardrobes, inside a tidy apartment. It comes with Wi-Fi, a fan and kitchen access. About 7 minutes on foot from the Faculty of Engineering at Capital University. Floor 3.",
+        "stop": "University bus stop"
+      }
+    },
+    {
+      "id": "cap-10",
+      "uni": 5,
+      "landlord": 2,
+      "price": 3000,
+      "deposit": 3000,
+      "gender": "any",
+      "room": "private",
+      "amenities": [
+        "wifi",
+        "ac",
+        "fan",
+        "furnished",
+        "kitchen"
+      ],
+      "by": "walk",
+      "walk": 6,
+      "metro": 3,
+      "shop": 2,
+      "lat": 29.85551,
+      "lng": 31.34065,
+      "photos": [
+        1,
+        2,
+        0
+      ],
+      "added": "2026-12-05T09:00:00.000Z",
+      "residents": 3,
+      "floor": 2,
+      "elevator": false,
+      "minStay": 3,
+      "internetWater": true,
+      "electricity": "shared",
+      "rules": [
+        "midnight",
+        "noGuests",
+        "noPets"
+      ],
+      "governorate": "cairo",
+      "district": "around-capital",
+      "street": "شارع المحطة",
+      "ar": {
+        "title": "غرفة خاصة اقتصادية قرب جامعة العاصمة",
+        "area": "محيط جامعة العاصمة، حلوان",
+        "address": "شارع المحطة، محيط جامعة العاصمة، القاهرة · موقع تقريبي",
+        "headline": "بيت مريح للطلاب",
+        "desc": "غرفة خاصة اقتصادية للطلاب والطالبات في شقة يسكنها 3 طلبة، مع مطبخ وحمّام مشتركين. مفروشة وبها واي فاي، تكييف، مروحة ومطبخ للاستخدام. تبعد حوالي 6 دقائق سيرًا عن كلية الهندسة بجامعة العاصمة. الدور 2.",
+        "stop": "موقف الجامعة"
+      },
+      "en": {
+        "title": "Budget-friendly private room near Capital University",
+        "area": "Around Capital University, Helwan",
+        "address": "El Mahatta Street, Around Capital University, Cairo · approximate location",
+        "headline": "A comfortable student home",
+        "desc": "A budget-friendly private room for students in an apartment shared by 3 students, with a shared kitchen and bathroom. It is furnished, with Wi-Fi, air conditioning, a fan and kitchen access. About 6 minutes on foot from the Faculty of Engineering at Capital University. Floor 2.",
+        "stop": "University bus stop"
+      }
+    },
+    {
+      "id": "cap-11",
+      "uni": 5,
+      "landlord": 0,
+      "price": 7200,
+      "deposit": 7200,
+      "gender": "women",
+      "room": "entire",
+      "amenities": [
+        "wifi",
+        "ac",
+        "fan",
+        "furnished",
+        "laundry",
+        "kitchen"
+      ],
+      "by": "walk",
+      "walk": 6,
+      "metro": 6,
+      "shop": 2,
+      "lat": 29.84743,
+      "lng": 31.34479,
+      "photos": [
+        2,
+        0,
+        1
+      ],
+      "added": "2026-12-11T09:00:00.000Z",
+      "residents": 4,
+      "floor": 3,
+      "elevator": true,
+      "minStay": 3,
+      "internetWater": true,
+      "electricity": "shared",
+      "rules": [
+        "noSmoking",
+        "noGuests",
+        "quiet"
+      ],
+      "governorate": "cairo",
+      "district": "around-capital",
+      "street": "شارع الأمل",
+      "ar": {
+        "title": "شقة كاملة هادئة قرب جامعة العاصمة",
+        "area": "محيط جامعة العاصمة، حلوان",
+        "address": "شارع الأمل، محيط جامعة العاصمة، القاهرة · موقع تقريبي",
+        "headline": "قريب من كل ما تحتاجه",
+        "desc": "شقة كاملة هادئة من 3 غرف نوم وصالة ومطبخ، مناسبة لمجموعة من 4 طالبات. مفروشة وبها واي فاي، تكييف، مروحة، غسالة ومطبخ للاستخدام. تبعد حوالي 6 دقائق سيرًا عن كلية الهندسة بجامعة العاصمة. الدور 3، وبالعمارة مصعد.",
+        "stop": "موقف الجامعة"
+      },
+      "en": {
+        "title": "Quiet full apartment near Capital University",
+        "area": "Around Capital University, Helwan",
+        "address": "El Amal Street, Around Capital University, Cairo · approximate location",
+        "headline": "Close to everything you need",
+        "desc": "A quiet apartment with 3 bedrooms, a living room and a kitchen, good for a group of 4 female students. It is furnished, with Wi-Fi, air conditioning, a fan, a washing machine and kitchen access. About 6 minutes on foot from the Faculty of Engineering at Capital University. Floor 3, with a lift in the building.",
+        "stop": "University bus stop"
+      }
+    },
+    {
+      "id": "cap-12",
+      "uni": 5,
+      "landlord": 0,
+      "price": 2800,
+      "deposit": 2800,
+      "gender": "women",
+      "room": "private",
+      "amenities": [
+        "wifi",
+        "fan",
+        "furnished",
+        "kitchen"
+      ],
+      "by": "bus",
+      "walk": 12,
+      "metro": 10,
+      "shop": 2,
+      "lat": 29.842,
+      "lng": 31.33,
+      "photos": [
+        0,
+        1,
+        2
+      ],
+      "added": "2026-12-04T09:00:00.000Z",
+      "residents": 3,
+      "floor": 2,
+      "elevator": false,
+      "minStay": 6,
+      "internetWater": true,
+      "electricity": "shared",
+      "rules": [
+        "quiet",
+        "noSmoking",
+        "noGuests"
+      ],
+      "governorate": "cairo",
+      "district": "helwan",
+      "street": "شارع الجمهورية",
+      "ar": {
+        "title": "غرفة خاصة نظيفة في حلوان",
+        "area": "حلوان، القاهرة",
+        "address": "شارع الجمهورية، حلوان، القاهرة · موقع تقريبي",
+        "headline": "مكان هادئ للمذاكرة",
+        "desc": "غرفة خاصة نظيفة للطالبات في شقة يسكنها 3 طالبات، مع مطبخ وحمّام مشتركين. مفروشة وبها واي فاي، مروحة ومطبخ للاستخدام. قريبة من مترو حلوان، والوصول إلى الجامعة بالأتوبيس يستغرق حوالي 12 دقيقة. الدور 2.",
+        "stop": "مترو حلوان"
+      },
+      "en": {
+        "title": "Clean private room in Helwan",
+        "area": "Helwan, Cairo",
+        "address": "El Gomhoreya Street, Helwan, Cairo · approximate location",
+        "headline": "A calm place to study",
+        "desc": "A clean private room for female students in an apartment shared by 3 students, with a shared kitchen and bathroom. It is furnished, with Wi-Fi, a fan and kitchen access. Close to Helwan Metro; the bus ride to the university takes about 12 minutes. Floor 2.",
+        "stop": "Helwan Metro"
+      }
+    },
+    {
+      "id": "cap-13",
+      "uni": 5,
+      "landlord": 1,
+      "price": 1400,
+      "deposit": 700,
+      "gender": "men",
+      "room": "shared",
+      "amenities": [
+        "wifi",
+        "fan",
+        "furnished",
+        "kitchen"
+      ],
+      "by": "bus",
+      "walk": 11,
+      "metro": 6,
+      "shop": 2,
+      "lat": 29.8438,
+      "lng": 31.33362,
+      "photos": [
+        1,
+        2,
+        0
+      ],
+      "added": "2026-11-30T09:00:00.000Z",
+      "residents": 4,
+      "floor": 1,
+      "elevator": false,
+      "minStay": 3,
+      "internetWater": true,
+      "electricity": "shared",
+      "rules": [
+        "noSmoking",
+        "noGuests",
+        "cleaning"
+      ],
+      "governorate": "cairo",
+      "district": "helwan",
+      "street": "شارع النصر",
+      "ar": {
+        "title": "سرير في غرفة مشتركة في حلوان",
+        "area": "حلوان، القاهرة",
+        "address": "شارع النصر، حلوان، القاهرة · موقع تقريبي",
+        "headline": "سعر مناسب وموقع ممتاز",
+        "desc": "سرير في غرفة لطالبين، بسريرين وخزانتين منفصلتين، داخل شقة نظيفة ومنظمة. مفروشة وبها واي فاي، مروحة ومطبخ للاستخدام. قريبة من مترو حلوان، والوصول إلى الجامعة بالأتوبيس يستغرق حوالي 11 دقيقة. الدور 1.",
+        "stop": "مترو حلوان"
+      },
+      "en": {
+        "title": "Shared room bed in Helwan",
+        "area": "Helwan, Cairo",
+        "address": "El Nasr Street, Helwan, Cairo · approximate location",
+        "headline": "A fair price in a great spot",
+        "desc": "A bed in a room for two male students, with two beds and two separate wardrobes, inside a tidy apartment. It is furnished, with Wi-Fi, a fan and kitchen access. Close to Helwan Metro; the bus ride to the university takes about 11 minutes. Floor 1.",
+        "stop": "Helwan Metro"
+      }
+    },
+    {
+      "id": "cap-14",
+      "uni": 5,
+      "landlord": 3,
+      "price": 2500,
+      "deposit": 2500,
+      "gender": "men",
+      "room": "private",
+      "amenities": [
+        "wifi",
+        "fan",
+        "furnished",
+        "kitchen"
+      ],
+      "by": "bus",
+      "walk": 13,
+      "metro": 11,
+      "shop": 2,
+      "lat": 29.84335,
+      "lng": 31.32565,
+      "photos": [
+        2,
+        0,
+        1
+      ],
+      "added": "2026-11-25T09:00:00.000Z",
+      "residents": 3,
+      "floor": 2,
+      "elevator": false,
+      "minStay": 3,
+      "internetWater": true,
+      "electricity": "included",
+      "rules": [
+        "cleaning",
+        "noSmoking",
+        "midnight"
+      ],
+      "governorate": "cairo",
+      "district": "helwan",
+      "street": "شارع 23 يوليو",
+      "ar": {
+        "title": "غرفة خاصة مشمسة في حلوان",
+        "area": "حلوان، القاهرة",
+        "address": "شارع 23 يوليو، حلوان، القاهرة · موقع تقريبي",
+        "headline": "ابدأ يومك الجامعي بسهولة",
+        "desc": "غرفة خاصة مشمسة للطلاب في شقة يسكنها 3 طلاب، مع مطبخ وحمّام مشتركين. مفروشة وبها واي فاي، مروحة ومطبخ للاستخدام. قريبة من مترو حلوان، والوصول إلى الجامعة بالأتوبيس يستغرق حوالي 13 دقيقة. الدور 2.",
+        "stop": "مترو حلوان"
+      },
+      "en": {
+        "title": "Sunny private room in Helwan",
+        "area": "Helwan, Cairo",
+        "address": "23 July Street, Helwan, Cairo · approximate location",
+        "headline": "An easy start to your university day",
+        "desc": "A sunny private room for male students in an apartment shared by 3 students, with a shared kitchen and bathroom. It is furnished, with Wi-Fi, a fan and kitchen access. Close to Helwan Metro; the bus ride to the university takes about 13 minutes. Floor 2.",
+        "stop": "Helwan Metro"
+      }
+    },
+    {
+      "id": "cap-15",
+      "uni": 5,
+      "landlord": 2,
+      "price": 5200,
+      "deposit": 5200,
+      "gender": "any",
+      "room": "entire",
+      "amenities": [
+        "wifi",
+        "ac",
+        "furnished",
+        "kitchen",
+        "laundry"
+      ],
+      "by": "bus",
+      "walk": 12,
+      "metro": 7,
+      "shop": 2,
+      "lat": 29.83931,
+      "lng": 31.33621,
+      "photos": [
+        0,
+        1,
+        2
+      ],
+      "added": "2026-12-02T09:00:00.000Z",
+      "residents": 4,
+      "floor": 3,
+      "elevator": true,
+      "minStay": 3,
+      "internetWater": true,
+      "electricity": "shared",
+      "rules": [
+        "noSmoking",
+        "noGuests",
+        "noPets"
+      ],
+      "governorate": "cairo",
+      "district": "helwan",
+      "street": "شارع الشهيد",
+      "ar": {
+        "title": "شقة كاملة مريحة في حلوان",
+        "area": "حلوان، القاهرة",
+        "address": "شارع الشهيد، حلوان، القاهرة · موقع تقريبي",
+        "headline": "سكن نظيف وآمن",
+        "desc": "شقة كاملة مريحة من 3 غرف نوم وصالة ومطبخ، مناسبة لمجموعة من 4 أصدقاء من الطلاب والطالبات. مفروشة وبها واي فاي، تكييف، مطبخ للاستخدام وغسالة. قريبة من مترو حلوان، والوصول إلى الجامعة بالأتوبيس يستغرق حوالي 12 دقيقة. الدور 3، وبالعمارة مصعد.",
+        "stop": "مترو حلوان"
+      },
+      "en": {
+        "title": "Comfortable full apartment in Helwan",
+        "area": "Helwan, Cairo",
+        "address": "El Shaheed Street, Helwan, Cairo · approximate location",
+        "headline": "A clean and safe home",
+        "desc": "A comfortable apartment with 3 bedrooms, a living room and a kitchen, good for a group of 4 student friends. It is furnished, with Wi-Fi, air conditioning, kitchen access and a washing machine. Close to Helwan Metro; the bus ride to the university takes about 12 minutes. Floor 3, with a lift in the building.",
+        "stop": "Helwan Metro"
+      }
+    },
+    {
+      "id": "cap-16",
+      "uni": 5,
+      "landlord": 0,
+      "price": 1500,
+      "deposit": 750,
+      "gender": "women",
+      "room": "shared",
+      "amenities": [
+        "wifi",
+        "fan",
+        "furnished",
+        "kitchen"
+      ],
+      "by": "bus",
+      "walk": 14,
+      "metro": 12,
+      "shop": 2,
+      "lat": 29.83859,
+      "lng": 31.32741,
+      "photos": [
+        1,
+        2,
+        0
+      ],
+      "added": "2026-11-27T09:00:00.000Z",
+      "residents": 4,
+      "floor": 2,
+      "elevator": false,
+      "minStay": 6,
+      "internetWater": true,
+      "electricity": "shared",
+      "rules": [
+        "cleaning",
+        "quiet",
+        "noGuests"
+      ],
+      "governorate": "cairo",
+      "district": "helwan",
+      "street": "شارع الجمهورية",
+      "ar": {
+        "title": "سرير في غرفة مشتركة في حلوان",
+        "area": "حلوان، القاهرة",
+        "address": "شارع الجمهورية، حلوان، القاهرة · موقع تقريبي",
+        "headline": "بيت مريح للطلاب",
+        "desc": "سرير في غرفة لطالبتين، بسريرين وخزانتين منفصلتين، داخل شقة نظيفة ومنظمة. مفروشة وبها واي فاي، مروحة ومطبخ للاستخدام. قريبة من مترو حلوان، والوصول إلى الجامعة بالأتوبيس يستغرق حوالي 14 دقيقة. الدور 2.",
+        "stop": "مترو حلوان"
+      },
+      "en": {
+        "title": "Shared room bed in Helwan",
+        "area": "Helwan, Cairo",
+        "address": "El Gomhoreya Street, Helwan, Cairo · approximate location",
+        "headline": "A comfortable student home",
+        "desc": "A bed in a room for two female students, with two beds and two separate wardrobes, inside a tidy apartment. It is furnished, with Wi-Fi, a fan and kitchen access. Close to Helwan Metro; the bus ride to the university takes about 14 minutes. Floor 2.",
+        "stop": "Helwan Metro"
+      }
+    },
+    {
+      "id": "cap-17",
+      "uni": 5,
+      "landlord": 0,
+      "price": 3100,
+      "deposit": 3100,
+      "gender": "women",
+      "room": "private",
+      "amenities": [
+        "wifi",
+        "ac",
+        "fan",
+        "furnished",
+        "kitchen"
+      ],
+      "by": "bus",
+      "walk": 11,
+      "metro": 8,
+      "shop": 2,
+      "lat": 29.84667,
+      "lng": 31.33124,
+      "photos": [
+        2,
+        0,
+        1
+      ],
+      "added": "2026-12-09T09:00:00.000Z",
+      "residents": 3,
+      "floor": 4,
+      "elevator": true,
+      "minStay": 3,
+      "internetWater": true,
+      "electricity": "shared",
+      "rules": [
+        "noPets",
+        "noSmoking",
+        "midnight"
+      ],
+      "governorate": "cairo",
+      "district": "helwan",
+      "street": "شارع النصر",
+      "ar": {
+        "title": "غرفة خاصة واسعة في حلوان",
+        "area": "حلوان، القاهرة",
+        "address": "شارع النصر، حلوان، القاهرة · موقع تقريبي",
+        "headline": "قريب من كل ما تحتاجه",
+        "desc": "غرفة خاصة واسعة للطالبات في شقة يسكنها 3 طالبات، مع مطبخ وحمّام مشتركين. مفروشة وبها واي فاي، تكييف، مروحة ومطبخ للاستخدام. قريبة من مترو حلوان، والوصول إلى الجامعة بالأتوبيس يستغرق حوالي 11 دقيقة. الدور 4، وبالعمارة مصعد.",
+        "stop": "مترو حلوان"
+      },
+      "en": {
+        "title": "Spacious private room in Helwan",
+        "area": "Helwan, Cairo",
+        "address": "El Nasr Street, Helwan, Cairo · approximate location",
+        "headline": "Close to everything you need",
+        "desc": "A spacious private room for female students in an apartment shared by 3 students, with a shared kitchen and bathroom. It is furnished, with Wi-Fi, air conditioning, a fan and kitchen access. Close to Helwan Metro; the bus ride to the university takes about 11 minutes. Floor 4, with a lift in the building.",
+        "stop": "Helwan Metro"
+      }
+    },
+    {
+      "id": "cap-18",
+      "uni": 5,
+      "landlord": 1,
+      "price": 4800,
+      "deposit": 4800,
+      "gender": "men",
+      "room": "entire",
+      "amenities": [
+        "wifi",
+        "fan",
+        "furnished",
+        "kitchen"
+      ],
+      "by": "bus",
+      "walk": 14,
+      "metro": 4,
+      "shop": 2,
+      "lat": 29.84236,
+      "lng": 31.32327,
+      "photos": [
+        0,
+        1,
+        2
+      ],
+      "added": "2026-11-17T09:00:00.000Z",
+      "residents": 4,
+      "floor": 1,
+      "elevator": false,
+      "minStay": 3,
+      "internetWater": true,
+      "electricity": "shared",
+      "rules": [
+        "cleaning",
+        "quiet",
+        "noGuests"
+      ],
+      "governorate": "cairo",
+      "district": "helwan",
+      "street": "شارع 23 يوليو",
+      "ar": {
+        "title": "شقة كاملة اقتصادية في حلوان",
+        "area": "حلوان، القاهرة",
+        "address": "شارع 23 يوليو، حلوان، القاهرة · موقع تقريبي",
+        "headline": "مكان هادئ للمذاكرة",
+        "desc": "شقة كاملة اقتصادية من 3 غرف نوم وصالة ومطبخ، مناسبة لمجموعة من 4 طلاب. مفروشة وبها واي فاي، مروحة ومطبخ للاستخدام. قريبة من مترو حلوان، والوصول إلى الجامعة بالأتوبيس يستغرق حوالي 14 دقيقة. الدور 1.",
+        "stop": "مترو حلوان"
+      },
+      "en": {
+        "title": "Budget-friendly full apartment in Helwan",
+        "area": "Helwan, Cairo",
+        "address": "23 July Street, Helwan, Cairo · approximate location",
+        "headline": "A calm place to study",
+        "desc": "A budget-friendly apartment with 3 bedrooms, a living room and a kitchen, good for a group of 4 male students. It is furnished, with Wi-Fi, a fan and kitchen access. Close to Helwan Metro; the bus ride to the university takes about 14 minutes. Floor 1.",
+        "stop": "Helwan Metro"
+      }
+    },
+    {
+      "id": "cap-19",
+      "uni": 5,
+      "landlord": 3,
+      "price": 2300,
+      "deposit": 2300,
+      "gender": "men",
+      "room": "private",
+      "amenities": [
+        "wifi",
+        "fan",
+        "kitchen"
+      ],
+      "by": "walk",
+      "walk": 11,
+      "metro": 9,
+      "shop": 2,
+      "lat": 29.84631,
+      "lng": 31.33497,
+      "photos": [
+        1,
+        2,
+        0
+      ],
+      "added": "2026-11-12T09:00:00.000Z",
+      "residents": 2,
+      "floor": 3,
+      "elevator": false,
+      "minStay": 3,
+      "internetWater": true,
+      "electricity": "shared",
+      "rules": [
+        "cleaning",
+        "midnight",
+        "quiet"
+      ],
+      "governorate": "cairo",
+      "district": "helwan",
+      "street": "شارع الشهيد",
+      "ar": {
+        "title": "غرفة خاصة هادئة في حلوان",
+        "area": "حلوان، القاهرة",
+        "address": "شارع الشهيد، حلوان، القاهرة · موقع تقريبي",
+        "headline": "سعر مناسب وموقع ممتاز",
+        "desc": "غرفة خاصة هادئة للطلاب في شقة يسكنها 2 طلاب، مع مطبخ وحمّام مشتركين. بها واي فاي، مروحة ومطبخ للاستخدام. تبعد حوالي 11 دقائق سيرًا عن كلية الهندسة بجامعة العاصمة. الدور 3.",
+        "stop": "مترو حلوان"
+      },
+      "en": {
+        "title": "Quiet private room in Helwan",
+        "area": "Helwan, Cairo",
+        "address": "El Shaheed Street, Helwan, Cairo · approximate location",
+        "headline": "A fair price in a great spot",
+        "desc": "A quiet private room for male students in an apartment shared by 2 students, with a shared kitchen and bathroom. It comes with Wi-Fi, a fan and kitchen access. About 11 minutes on foot from the Faculty of Engineering at Capital University. Floor 3.",
+        "stop": "Helwan Metro"
+      }
+    },
+    {
+      "id": "cap-20",
+      "uni": 5,
+      "landlord": 1,
+      "price": 1300,
+      "deposit": 650,
+      "gender": "men",
+      "room": "shared",
+      "amenities": [
+        "wifi",
+        "fan",
+        "kitchen"
+      ],
+      "by": "bus",
+      "walk": 14,
+      "metro": 5,
+      "shop": 2,
+      "lat": 29.83643,
+      "lng": 31.32896,
+      "photos": [
+        2,
+        0,
+        1
+      ],
+      "added": "2026-11-23T09:00:00.000Z",
+      "residents": 5,
+      "floor": 2,
+      "elevator": false,
+      "minStay": 6,
+      "internetWater": true,
+      "electricity": "shared",
+      "rules": [
+        "midnight",
+        "cleaning",
+        "quiet"
+      ],
+      "governorate": "cairo",
+      "district": "helwan",
+      "street": "شارع الجمهورية",
+      "ar": {
+        "title": "سرير في غرفة مشتركة في حلوان",
+        "area": "حلوان، القاهرة",
+        "address": "شارع الجمهورية، حلوان، القاهرة · موقع تقريبي",
+        "headline": "ابدأ يومك الجامعي بسهولة",
+        "desc": "سرير في غرفة لطالبين، بسريرين وخزانتين منفصلتين، داخل شقة نظيفة ومنظمة. بها واي فاي، مروحة ومطبخ للاستخدام. قريبة من مترو حلوان، والوصول إلى الجامعة بالأتوبيس يستغرق حوالي 14 دقيقة. الدور 2.",
+        "stop": "مترو حلوان"
+      },
+      "en": {
+        "title": "Shared room bed in Helwan",
+        "area": "Helwan, Cairo",
+        "address": "El Gomhoreya Street, Helwan, Cairo · approximate location",
+        "headline": "An easy start to your university day",
+        "desc": "A bed in a room for two male students, with two beds and two separate wardrobes, inside a tidy apartment. It comes with Wi-Fi, a fan and kitchen access. Close to Helwan Metro; the bus ride to the university takes about 14 minutes. Floor 2.",
+        "stop": "Helwan Metro"
+      }
+    },
+    {
+      "id": "cap-21",
+      "uni": 5,
+      "landlord": 2,
+      "price": 2700,
+      "deposit": 2700,
+      "gender": "any",
+      "room": "private",
+      "amenities": [
+        "wifi",
+        "ac",
+        "fan",
+        "furnished",
+        "kitchen"
+      ],
+      "by": "bus",
+      "walk": 10,
+      "metro": 10,
+      "shop": 2,
+      "lat": 29.8429,
+      "lng": 31.33725,
+      "photos": [
+        0,
+        1,
+        2
+      ],
+      "added": "2026-11-29T09:00:00.000Z",
+      "residents": 3,
+      "floor": 2,
+      "elevator": false,
+      "minStay": 3,
+      "internetWater": true,
+      "electricity": "included",
+      "rules": [
+        "cleaning",
+        "noGuests",
+        "midnight"
+      ],
+      "governorate": "cairo",
+      "district": "helwan",
+      "street": "شارع النصر",
+      "ar": {
+        "title": "غرفة خاصة مشرقة في حلوان",
+        "area": "حلوان، القاهرة",
+        "address": "شارع النصر، حلوان، القاهرة · موقع تقريبي",
+        "headline": "سكن نظيف وآمن",
+        "desc": "غرفة خاصة مشرقة للطلاب والطالبات في شقة يسكنها 3 طلبة، مع مطبخ وحمّام مشتركين. مفروشة وبها واي فاي، تكييف، مروحة ومطبخ للاستخدام. قريبة من مترو حلوان، والوصول إلى الجامعة بالأتوبيس يستغرق حوالي 10 دقيقة. الدور 2.",
+        "stop": "مترو حلوان"
+      },
+      "en": {
+        "title": "Bright private room in Helwan",
+        "area": "Helwan, Cairo",
+        "address": "El Nasr Street, Helwan, Cairo · approximate location",
+        "headline": "A clean and safe home",
+        "desc": "A bright private room for students in an apartment shared by 3 students, with a shared kitchen and bathroom. It is furnished, with Wi-Fi, air conditioning, a fan and kitchen access. Close to Helwan Metro; the bus ride to the university takes about 10 minutes. Floor 2.",
+        "stop": "Helwan Metro"
+      }
+    },
+    {
+      "id": "cap-22",
+      "uni": 5,
+      "landlord": 0,
+      "price": 6200,
+      "deposit": 6200,
+      "gender": "women",
+      "room": "entire",
+      "amenities": [
+        "wifi",
+        "ac",
+        "fan",
+        "furnished",
+        "laundry",
+        "kitchen"
+      ],
+      "by": "bus",
+      "walk": 14,
+      "metro": 6,
+      "shop": 2,
+      "lat": 29.83931,
+      "lng": 31.32461,
+      "photos": [
+        1,
+        2,
+        0
+      ],
+      "added": "2026-12-06T09:00:00.000Z",
+      "residents": 4,
+      "floor": 5,
+      "elevator": true,
+      "minStay": 3,
+      "internetWater": true,
+      "electricity": "shared",
+      "rules": [
+        "noPets",
+        "cleaning",
+        "noSmoking"
+      ],
+      "governorate": "cairo",
+      "district": "helwan",
+      "street": "شارع 23 يوليو",
+      "ar": {
+        "title": "شقة كاملة مشمسة في حلوان",
+        "area": "حلوان، القاهرة",
+        "address": "شارع 23 يوليو، حلوان، القاهرة · موقع تقريبي",
+        "headline": "بيت مريح للطلاب",
+        "desc": "شقة كاملة مشمسة من 3 غرف نوم وصالة ومطبخ، مناسبة لمجموعة من 4 طالبات. مفروشة وبها واي فاي، تكييف، مروحة، غسالة ومطبخ للاستخدام. قريبة من مترو حلوان، والوصول إلى الجامعة بالأتوبيس يستغرق حوالي 14 دقيقة. الدور 5، وبالعمارة مصعد.",
+        "stop": "مترو حلوان"
+      },
+      "en": {
+        "title": "Sunny full apartment in Helwan",
+        "area": "Helwan, Cairo",
+        "address": "23 July Street, Helwan, Cairo · approximate location",
+        "headline": "A comfortable student home",
+        "desc": "A sunny apartment with 3 bedrooms, a living room and a kitchen, good for a group of 4 female students. It is furnished, with Wi-Fi, air conditioning, a fan, a washing machine and kitchen access. Close to Helwan Metro; the bus ride to the university takes about 14 minutes. Floor 5, with a lift in the building.",
+        "stop": "Helwan Metro"
+      }
+    },
+    {
+      "id": "cap-23",
+      "uni": 5,
+      "landlord": 0,
+      "price": 2600,
+      "deposit": 2600,
+      "gender": "women",
+      "room": "private",
+      "amenities": [
+        "wifi",
+        "fan",
+        "furnished",
+        "kitchen"
+      ],
+      "by": "metro",
+      "walk": 16,
+      "metro": 11,
+      "shop": 2,
+      "lat": 29.865,
+      "lng": 31.32,
+      "photos": [
+        2,
+        0,
+        1
+      ],
+      "added": "2026-12-07T09:00:00.000Z",
+      "residents": 3,
+      "floor": 2,
+      "elevator": false,
+      "minStay": 3,
+      "internetWater": true,
+      "electricity": "shared",
+      "rules": [
+        "noPets",
+        "noGuests",
+        "noSmoking"
+      ],
+      "governorate": "cairo",
+      "district": "ain-helwan",
+      "street": "شارع المنشية",
+      "ar": {
+        "title": "غرفة خاصة مريحة في عين حلوان",
+        "area": "عين حلوان، القاهرة",
+        "address": "شارع المنشية، عين حلوان، القاهرة · موقع تقريبي",
+        "headline": "قريب من كل ما تحتاجه",
+        "desc": "غرفة خاصة مريحة للطالبات في شقة يسكنها 3 طالبات، مع مطبخ وحمّام مشتركين. مفروشة وبها واي فاي، مروحة ومطبخ للاستخدام. قريبة من مترو عين حلوان، والوصول إلى الجامعة يستغرق حوالي 16 دقيقة. الدور 2.",
+        "stop": "مترو عين حلوان"
+      },
+      "en": {
+        "title": "Comfortable private room in Ain Helwan",
+        "area": "Ain Helwan, Cairo",
+        "address": "El Manshiya Street, Ain Helwan, Cairo · approximate location",
+        "headline": "Close to everything you need",
+        "desc": "A comfortable private room for female students in an apartment shared by 3 students, with a shared kitchen and bathroom. It is furnished, with Wi-Fi, a fan and kitchen access. Close to Ain Helwan Metro; the trip to the university takes about 16 minutes. Floor 2.",
+        "stop": "Ain Helwan Metro"
+      }
+    },
+    {
+      "id": "cap-24",
+      "uni": 5,
+      "landlord": 0,
+      "price": 1300,
+      "deposit": 650,
+      "gender": "women",
+      "room": "shared",
+      "amenities": [
+        "wifi",
+        "fan",
+        "furnished",
+        "kitchen"
+      ],
+      "by": "metro",
+      "walk": 15,
+      "metro": 7,
+      "shop": 2,
+      "lat": 29.86635,
+      "lng": 31.32311,
+      "photos": [
+        0,
+        1,
+        2
+      ],
+      "added": "2026-11-26T09:00:00.000Z",
+      "residents": 4,
+      "floor": 1,
+      "elevator": false,
+      "minStay": 6,
+      "internetWater": true,
+      "electricity": "shared",
+      "rules": [
+        "quiet",
+        "cleaning",
+        "noGuests"
+      ],
+      "governorate": "cairo",
+      "district": "ain-helwan",
+      "street": "شارع عين حلوان",
+      "ar": {
+        "title": "سرير في غرفة مشتركة في عين حلوان",
+        "area": "عين حلوان، القاهرة",
+        "address": "شارع عين حلوان، عين حلوان، القاهرة · موقع تقريبي",
+        "headline": "مكان هادئ للمذاكرة",
+        "desc": "سرير في غرفة لطالبتين، بسريرين وخزانتين منفصلتين، داخل شقة نظيفة ومنظمة. مفروشة وبها واي فاي، مروحة ومطبخ للاستخدام. قريبة من مترو عين حلوان، والوصول إلى الجامعة يستغرق حوالي 15 دقيقة. الدور 1.",
+        "stop": "مترو عين حلوان"
+      },
+      "en": {
+        "title": "Shared room bed in Ain Helwan",
+        "area": "Ain Helwan, Cairo",
+        "address": "Ain Helwan Street, Ain Helwan, Cairo · approximate location",
+        "headline": "A calm place to study",
+        "desc": "A bed in a room for two female students, with two beds and two separate wardrobes, inside a tidy apartment. It is furnished, with Wi-Fi, a fan and kitchen access. Close to Ain Helwan Metro; the trip to the university takes about 15 minutes. Floor 1.",
+        "stop": "Ain Helwan Metro"
+      }
+    },
+    {
+      "id": "cap-25",
+      "uni": 5,
+      "landlord": 1,
+      "price": 2200,
+      "deposit": 2200,
+      "gender": "men",
+      "room": "private",
+      "amenities": [
+        "wifi",
+        "fan",
+        "furnished",
+        "kitchen"
+      ],
+      "by": "metro",
+      "walk": 17,
+      "metro": 12,
+      "shop": 2,
+      "lat": 29.86698,
+      "lng": 31.31637,
+      "photos": [
+        1,
+        2,
+        0
+      ],
+      "added": "2026-11-20T09:00:00.000Z",
+      "residents": 3,
+      "floor": 3,
+      "elevator": false,
+      "minStay": 3,
+      "internetWater": true,
+      "electricity": "shared",
+      "rules": [
+        "noGuests",
+        "cleaning",
+        "noPets"
+      ],
+      "governorate": "cairo",
+      "district": "ain-helwan",
+      "street": "شارع الحرية",
+      "ar": {
+        "title": "غرفة خاصة واسعة في عين حلوان",
+        "area": "عين حلوان، القاهرة",
+        "address": "شارع الحرية، عين حلوان، القاهرة · موقع تقريبي",
+        "headline": "سعر مناسب وموقع ممتاز",
+        "desc": "غرفة خاصة واسعة للطلاب في شقة يسكنها 3 طلاب، مع مطبخ وحمّام مشتركين. مفروشة وبها واي فاي، مروحة ومطبخ للاستخدام. قريبة من مترو عين حلوان، والوصول إلى الجامعة يستغرق حوالي 17 دقيقة. الدور 3.",
+        "stop": "مترو عين حلوان"
+      },
+      "en": {
+        "title": "Spacious private room in Ain Helwan",
+        "area": "Ain Helwan, Cairo",
+        "address": "El Horreya Street, Ain Helwan, Cairo · approximate location",
+        "headline": "A fair price in a great spot",
+        "desc": "A spacious private room for male students in an apartment shared by 3 students, with a shared kitchen and bathroom. It is furnished, with Wi-Fi, a fan and kitchen access. Close to Ain Helwan Metro; the trip to the university takes about 17 minutes. Floor 3.",
+        "stop": "Ain Helwan Metro"
+      }
+    },
+    {
+      "id": "cap-26",
+      "uni": 5,
+      "landlord": 2,
+      "price": 4600,
+      "deposit": 4600,
+      "gender": "any",
+      "room": "entire",
+      "amenities": [
+        "wifi",
+        "ac",
+        "furnished",
+        "laundry",
+        "kitchen"
+      ],
+      "by": "metro",
+      "walk": 14,
+      "metro": 8,
+      "shop": 2,
+      "lat": 29.86275,
+      "lng": 31.32466,
+      "photos": [
+        2,
+        0,
+        1
+      ],
+      "added": "2026-12-03T09:00:00.000Z",
+      "residents": 4,
+      "floor": 2,
+      "elevator": false,
+      "minStay": 3,
+      "internetWater": true,
+      "electricity": "shared",
+      "rules": [
+        "quiet",
+        "midnight",
+        "noPets"
+      ],
+      "governorate": "cairo",
+      "district": "ain-helwan",
+      "street": "شارع المنشية",
+      "ar": {
+        "title": "شقة كاملة اقتصادية في عين حلوان",
+        "area": "عين حلوان، القاهرة",
+        "address": "شارع المنشية، عين حلوان، القاهرة · موقع تقريبي",
+        "headline": "ابدأ يومك الجامعي بسهولة",
+        "desc": "شقة كاملة اقتصادية من 3 غرف نوم وصالة ومطبخ، مناسبة لمجموعة من 4 أصدقاء من الطلاب والطالبات. مفروشة وبها واي فاي، تكييف، غسالة ومطبخ للاستخدام. قريبة من مترو عين حلوان، والوصول إلى الجامعة يستغرق حوالي 14 دقيقة. الدور 2.",
+        "stop": "مترو عين حلوان"
+      },
+      "en": {
+        "title": "Budget-friendly full apartment in Ain Helwan",
+        "area": "Ain Helwan, Cairo",
+        "address": "El Manshiya Street, Ain Helwan, Cairo · approximate location",
+        "headline": "An easy start to your university day",
+        "desc": "A budget-friendly apartment with 3 bedrooms, a living room and a kitchen, good for a group of 4 student friends. It is furnished, with Wi-Fi, air conditioning, a washing machine and kitchen access. Close to Ain Helwan Metro; the trip to the university takes about 14 minutes. Floor 2.",
+        "stop": "Ain Helwan Metro"
+      }
+    },
+    {
+      "id": "cap-27",
+      "uni": 5,
+      "landlord": 3,
+      "price": 1200,
+      "deposit": 600,
+      "gender": "men",
+      "room": "shared",
+      "amenities": [
+        "wifi",
+        "fan",
+        "kitchen"
+      ],
+      "by": "metro",
+      "walk": 16,
+      "metro": 4,
+      "shop": 2,
+      "lat": 29.86141,
+      "lng": 31.31793,
+      "photos": [
+        0,
+        1,
+        2
+      ],
+      "added": "2026-11-14T09:00:00.000Z",
+      "residents": 5,
+      "floor": 2,
+      "elevator": false,
+      "minStay": 3,
+      "internetWater": true,
+      "electricity": "shared",
+      "rules": [
+        "cleaning",
+        "noPets",
+        "noGuests"
+      ],
+      "governorate": "cairo",
+      "district": "ain-helwan",
+      "street": "شارع عين حلوان",
+      "ar": {
+        "title": "سرير في غرفة مشتركة في عين حلوان",
+        "area": "عين حلوان، القاهرة",
+        "address": "شارع عين حلوان، عين حلوان، القاهرة · موقع تقريبي",
+        "headline": "سكن نظيف وآمن",
+        "desc": "سرير في غرفة لطالبين، بسريرين وخزانتين منفصلتين، داخل شقة نظيفة ومنظمة. بها واي فاي، مروحة ومطبخ للاستخدام. قريبة من مترو عين حلوان، والوصول إلى الجامعة يستغرق حوالي 16 دقيقة. الدور 2.",
+        "stop": "مترو عين حلوان"
+      },
+      "en": {
+        "title": "Shared room bed in Ain Helwan",
+        "area": "Ain Helwan, Cairo",
+        "address": "Ain Helwan Street, Ain Helwan, Cairo · approximate location",
+        "headline": "A clean and safe home",
+        "desc": "A bed in a room for two male students, with two beds and two separate wardrobes, inside a tidy apartment. It comes with Wi-Fi, a fan and kitchen access. Close to Ain Helwan Metro; the trip to the university takes about 16 minutes. Floor 2.",
+        "stop": "Ain Helwan Metro"
+      }
+    },
+    {
+      "id": "cap-28",
+      "uni": 5,
+      "landlord": 2,
+      "price": 2900,
+      "deposit": 2900,
+      "gender": "women",
+      "room": "private",
+      "amenities": [
+        "wifi",
+        "ac",
+        "fan",
+        "furnished",
+        "kitchen"
+      ],
+      "by": "metro",
+      "walk": 17,
+      "metro": 9,
+      "shop": 2,
+      "lat": 29.86967,
+      "lng": 31.32155,
+      "photos": [
+        1,
+        2,
+        0
+      ],
+      "added": "2026-12-08T09:00:00.000Z",
+      "residents": 3,
+      "floor": 4,
+      "elevator": true,
+      "minStay": 6,
+      "internetWater": true,
+      "electricity": "included",
+      "rules": [
+        "noPets",
+        "quiet",
+        "noSmoking"
+      ],
+      "governorate": "cairo",
+      "district": "ain-helwan",
+      "street": "شارع الحرية",
+      "ar": {
+        "title": "غرفة خاصة نظيفة في عين حلوان",
+        "area": "عين حلوان، القاهرة",
+        "address": "شارع الحرية، عين حلوان، القاهرة · موقع تقريبي",
+        "headline": "بيت مريح للطلاب",
+        "desc": "غرفة خاصة نظيفة للطالبات في شقة يسكنها 3 طالبات، مع مطبخ وحمّام مشتركين. مفروشة وبها واي فاي، تكييف، مروحة ومطبخ للاستخدام. قريبة من مترو عين حلوان، والوصول إلى الجامعة يستغرق حوالي 17 دقيقة. الدور 4، وبالعمارة مصعد.",
+        "stop": "مترو عين حلوان"
+      },
+      "en": {
+        "title": "Clean private room in Ain Helwan",
+        "area": "Ain Helwan, Cairo",
+        "address": "El Horreya Street, Ain Helwan, Cairo · approximate location",
+        "headline": "A comfortable student home",
+        "desc": "A clean private room for female students in an apartment shared by 3 students, with a shared kitchen and bathroom. It is furnished, with Wi-Fi, air conditioning, a fan and kitchen access. Close to Ain Helwan Metro; the trip to the university takes about 17 minutes. Floor 4, with a lift in the building.",
+        "stop": "Ain Helwan Metro"
+      }
+    },
+    {
+      "id": "cap-29",
+      "uni": 5,
+      "landlord": 3,
+      "price": 2000,
+      "deposit": 2000,
+      "gender": "men",
+      "room": "private",
+      "amenities": [
+        "wifi",
+        "fan",
+        "kitchen"
+      ],
+      "by": "metro",
+      "walk": 17,
+      "metro": 5,
+      "shop": 2,
+      "lat": 29.86446,
+      "lng": 31.31461,
+      "photos": [
+        2,
+        0,
+        1
+      ],
+      "added": "2026-11-07T09:00:00.000Z",
+      "residents": 2,
+      "floor": 1,
+      "elevator": false,
+      "minStay": 3,
+      "internetWater": true,
+      "electricity": "shared",
+      "rules": [
+        "midnight",
+        "noSmoking",
+        "quiet"
+      ],
+      "governorate": "cairo",
+      "district": "ain-helwan",
+      "street": "شارع المنشية",
+      "ar": {
+        "title": "غرفة خاصة مشرقة في عين حلوان",
+        "area": "عين حلوان، القاهرة",
+        "address": "شارع المنشية، عين حلوان، القاهرة · موقع تقريبي",
+        "headline": "قريب من كل ما تحتاجه",
+        "desc": "غرفة خاصة مشرقة للطلاب في شقة يسكنها 2 طلاب، مع مطبخ وحمّام مشتركين. بها واي فاي، مروحة ومطبخ للاستخدام. قريبة من مترو عين حلوان، والوصول إلى الجامعة يستغرق حوالي 17 دقيقة. الدور 1.",
+        "stop": "مترو عين حلوان"
+      },
+      "en": {
+        "title": "Bright private room in Ain Helwan",
+        "area": "Ain Helwan, Cairo",
+        "address": "El Manshiya Street, Ain Helwan, Cairo · approximate location",
+        "headline": "Close to everything you need",
+        "desc": "A bright private room for male students in an apartment shared by 2 students, with a shared kitchen and bathroom. It comes with Wi-Fi, a fan and kitchen access. Close to Ain Helwan Metro; the trip to the university takes about 17 minutes. Floor 1.",
+        "stop": "Ain Helwan Metro"
+      }
+    },
+    {
+      "id": "cap-30",
+      "uni": 5,
+      "landlord": 1,
+      "price": 5400,
+      "deposit": 5400,
+      "gender": "men",
+      "room": "entire",
+      "amenities": [
+        "wifi",
+        "ac",
+        "fan",
+        "furnished",
+        "kitchen"
+      ],
+      "by": "metro",
+      "walk": 15,
+      "metro": 10,
+      "shop": 2,
+      "lat": 29.86796,
+      "lng": 31.32622,
+      "photos": [
+        0,
+        1,
+        2
+      ],
+      "added": "2026-11-21T09:00:00.000Z",
+      "residents": 4,
+      "floor": 3,
+      "elevator": true,
+      "minStay": 3,
+      "internetWater": true,
+      "electricity": "shared",
+      "rules": [
+        "noSmoking",
+        "noPets",
+        "noGuests"
+      ],
+      "governorate": "cairo",
+      "district": "ain-helwan",
+      "street": "شارع عين حلوان",
+      "ar": {
+        "title": "شقة كاملة مشمسة في عين حلوان",
+        "area": "عين حلوان، القاهرة",
+        "address": "شارع عين حلوان، عين حلوان، القاهرة · موقع تقريبي",
+        "headline": "مكان هادئ للمذاكرة",
+        "desc": "شقة كاملة مشمسة من 3 غرف نوم وصالة ومطبخ، مناسبة لمجموعة من 4 طلاب. مفروشة وبها واي فاي، تكييف، مروحة ومطبخ للاستخدام. قريبة من مترو عين حلوان، والوصول إلى الجامعة يستغرق حوالي 15 دقيقة. الدور 3، وبالعمارة مصعد.",
+        "stop": "مترو عين حلوان"
+      },
+      "en": {
+        "title": "Sunny full apartment in Ain Helwan",
+        "area": "Ain Helwan, Cairo",
+        "address": "Ain Helwan Street, Ain Helwan, Cairo · approximate location",
+        "headline": "A calm place to study",
+        "desc": "A sunny apartment with 3 bedrooms, a living room and a kitchen, good for a group of 4 male students. It is furnished, with Wi-Fi, air conditioning, a fan and kitchen access. Close to Ain Helwan Metro; the trip to the university takes about 15 minutes. Floor 3, with a lift in the building.",
+        "stop": "Ain Helwan Metro"
+      }
+    },
+    {
+      "id": "cap-31",
+      "uni": 5,
+      "landlord": 0,
+      "price": 2800,
+      "deposit": 2800,
+      "gender": "women",
+      "room": "private",
+      "amenities": [
+        "wifi",
+        "ac",
+        "fan",
+        "furnished",
+        "kitchen"
+      ],
+      "by": "metro",
+      "walk": 20,
+      "metro": 6,
+      "shop": 2,
+      "lat": 29.877,
+      "lng": 31.313,
+      "photos": [
+        1,
+        2,
+        0
+      ],
+      "added": "2026-12-08T09:00:00.000Z",
+      "residents": 3,
+      "floor": 3,
+      "elevator": true,
+      "minStay": 3,
+      "internetWater": true,
+      "electricity": "shared",
+      "rules": [
+        "midnight",
+        "cleaning",
+        "noGuests"
+      ],
+      "governorate": "cairo",
+      "district": "hadayek-helwan",
+      "street": "شارع السلام",
+      "ar": {
+        "title": "غرفة خاصة مريحة في حدائق حلوان",
+        "area": "حدائق حلوان، القاهرة",
+        "address": "شارع السلام، حدائق حلوان، القاهرة · موقع تقريبي",
+        "headline": "سعر مناسب وموقع ممتاز",
+        "desc": "غرفة خاصة مريحة للطالبات في شقة يسكنها 3 طالبات، مع مطبخ وحمّام مشتركين. مفروشة وبها واي فاي، تكييف، مروحة ومطبخ للاستخدام. قريبة من مترو حدائق حلوان، والوصول إلى الجامعة يستغرق حوالي 20 دقيقة. الدور 3، وبالعمارة مصعد.",
+        "stop": "مترو حدائق حلوان"
+      },
+      "en": {
+        "title": "Comfortable private room in Hadayek Helwan",
+        "area": "Hadayek Helwan, Cairo",
+        "address": "El Salam Street, Hadayek Helwan, Cairo · approximate location",
+        "headline": "A fair price in a great spot",
+        "desc": "A comfortable private room for female students in an apartment shared by 3 students, with a shared kitchen and bathroom. It is furnished, with Wi-Fi, air conditioning, a fan and kitchen access. Close to Hadayek Helwan Metro; the trip to the university takes about 20 minutes. Floor 3, with a lift in the building.",
+        "stop": "Hadayek Helwan Metro"
+      }
+    },
+    {
+      "id": "cap-32",
+      "uni": 5,
+      "landlord": 1,
+      "price": 1500,
+      "deposit": 750,
+      "gender": "men",
+      "room": "shared",
+      "amenities": [
+        "wifi",
+        "fan",
+        "furnished",
+        "kitchen"
+      ],
+      "by": "metro",
+      "walk": 20,
+      "metro": 11,
+      "shop": 2,
+      "lat": 29.87925,
+      "lng": 31.31714,
+      "photos": [
+        2,
+        0,
+        1
+      ],
+      "added": "2026-11-24T09:00:00.000Z",
+      "residents": 4,
+      "floor": 2,
+      "elevator": false,
+      "minStay": 6,
+      "internetWater": true,
+      "electricity": "shared",
+      "rules": [
+        "noPets",
+        "quiet",
+        "cleaning"
+      ],
+      "governorate": "cairo",
+      "district": "hadayek-helwan",
+      "street": "شارع الحدائق",
+      "ar": {
+        "title": "سرير في غرفة مشتركة في حدائق حلوان",
+        "area": "حدائق حلوان، القاهرة",
+        "address": "شارع الحدائق، حدائق حلوان، القاهرة · موقع تقريبي",
+        "headline": "ابدأ يومك الجامعي بسهولة",
+        "desc": "سرير في غرفة لطالبين، بسريرين وخزانتين منفصلتين، داخل شقة نظيفة ومنظمة. مفروشة وبها واي فاي، مروحة ومطبخ للاستخدام. قريبة من مترو حدائق حلوان، والوصول إلى الجامعة يستغرق حوالي 20 دقيقة. الدور 2.",
+        "stop": "مترو حدائق حلوان"
+      },
+      "en": {
+        "title": "Shared room bed in Hadayek Helwan",
+        "area": "Hadayek Helwan, Cairo",
+        "address": "El Hadayek Street, Hadayek Helwan, Cairo · approximate location",
+        "headline": "An easy start to your university day",
+        "desc": "A bed in a room for two male students, with two beds and two separate wardrobes, inside a tidy apartment. It is furnished, with Wi-Fi, a fan and kitchen access. Close to Hadayek Helwan Metro; the trip to the university takes about 20 minutes. Floor 2.",
+        "stop": "Hadayek Helwan Metro"
+      }
+    },
+    {
+      "id": "cap-33",
+      "uni": 5,
+      "landlord": 2,
+      "price": 5800,
+      "deposit": 5800,
+      "gender": "any",
+      "room": "entire",
+      "amenities": [
+        "wifi",
+        "ac",
+        "furnished",
+        "laundry",
+        "kitchen"
+      ],
+      "by": "metro",
+      "walk": 21,
+      "metro": 7,
+      "shop": 2,
+      "lat": 29.8752,
+      "lng": 31.30906,
+      "photos": [
+        0,
+        1,
+        2
+      ],
+      "added": "2026-12-04T09:00:00.000Z",
+      "residents": 4,
+      "floor": 4,
+      "elevator": true,
+      "minStay": 3,
+      "internetWater": true,
+      "electricity": "shared",
+      "rules": [
+        "cleaning",
+        "quiet",
+        "noPets"
+      ],
+      "governorate": "cairo",
+      "district": "hadayek-helwan",
+      "street": "شارع السلام",
+      "ar": {
+        "title": "شقة كاملة واسعة في حدائق حلوان",
+        "area": "حدائق حلوان، القاهرة",
+        "address": "شارع السلام، حدائق حلوان، القاهرة · موقع تقريبي",
+        "headline": "سكن نظيف وآمن",
+        "desc": "شقة كاملة واسعة من 3 غرف نوم وصالة ومطبخ، مناسبة لمجموعة من 4 أصدقاء من الطلاب والطالبات. مفروشة وبها واي فاي، تكييف، غسالة ومطبخ للاستخدام. قريبة من مترو حدائق حلوان، والوصول إلى الجامعة يستغرق حوالي 21 دقيقة. الدور 4، وبالعمارة مصعد.",
+        "stop": "مترو حدائق حلوان"
+      },
+      "en": {
+        "title": "Spacious full apartment in Hadayek Helwan",
+        "area": "Hadayek Helwan, Cairo",
+        "address": "El Salam Street, Hadayek Helwan, Cairo · approximate location",
+        "headline": "A clean and safe home",
+        "desc": "A spacious apartment with 3 bedrooms, a living room and a kitchen, good for a group of 4 student friends. It is furnished, with Wi-Fi, air conditioning, a washing machine and kitchen access. Close to Hadayek Helwan Metro; the trip to the university takes about 21 minutes. Floor 4, with a lift in the building.",
+        "stop": "Hadayek Helwan Metro"
+      }
+    },
+    {
+      "id": "cap-34",
+      "uni": 5,
+      "landlord": 3,
+      "price": 2400,
+      "deposit": 2400,
+      "gender": "men",
+      "room": "private",
+      "amenities": [
+        "wifi",
+        "fan",
+        "furnished",
+        "kitchen"
+      ],
+      "by": "metro",
+      "walk": 19,
+      "metro": 12,
+      "shop": 2,
+      "lat": 29.87296,
+      "lng": 31.31559,
+      "photos": [
+        1,
+        2,
+        0
+      ],
+      "added": "2026-11-18T09:00:00.000Z",
+      "residents": 3,
+      "floor": 2,
+      "elevator": false,
+      "minStay": 3,
+      "internetWater": true,
+      "electricity": "shared",
+      "rules": [
+        "quiet",
+        "noSmoking",
+        "cleaning"
+      ],
+      "governorate": "cairo",
+      "district": "hadayek-helwan",
+      "street": "شارع الحدائق",
+      "ar": {
+        "title": "غرفة خاصة اقتصادية في حدائق حلوان",
+        "area": "حدائق حلوان، القاهرة",
+        "address": "شارع الحدائق، حدائق حلوان، القاهرة · موقع تقريبي",
+        "headline": "بيت مريح للطلاب",
+        "desc": "غرفة خاصة اقتصادية للطلاب في شقة يسكنها 3 طلاب، مع مطبخ وحمّام مشتركين. مفروشة وبها واي فاي، مروحة ومطبخ للاستخدام. قريبة من مترو حدائق حلوان، والوصول إلى الجامعة يستغرق حوالي 19 دقيقة. الدور 2.",
+        "stop": "مترو حدائق حلوان"
+      },
+      "en": {
+        "title": "Budget-friendly private room in Hadayek Helwan",
+        "area": "Hadayek Helwan, Cairo",
+        "address": "El Hadayek Street, Hadayek Helwan, Cairo · approximate location",
+        "headline": "A comfortable student home",
+        "desc": "A budget-friendly private room for male students in an apartment shared by 3 students, with a shared kitchen and bathroom. It is furnished, with Wi-Fi, a fan and kitchen access. Close to Hadayek Helwan Metro; the trip to the university takes about 19 minutes. Floor 2.",
+        "stop": "Hadayek Helwan Metro"
+      }
+    },
+    {
+      "id": "cap-35",
+      "uni": 5,
+      "landlord": 0,
+      "price": 1400,
+      "deposit": 700,
+      "gender": "women",
+      "room": "shared",
+      "amenities": [
+        "wifi",
+        "fan",
+        "furnished",
+        "kitchen"
+      ],
+      "by": "metro",
+      "walk": 22,
+      "metro": 8,
+      "shop": 2,
+      "lat": 29.88041,
+      "lng": 31.30782,
+      "photos": [
+        2,
+        0,
+        1
+      ],
+      "added": "2026-11-30T09:00:00.000Z",
+      "residents": 4,
+      "floor": 1,
+      "elevator": false,
+      "minStay": 3,
+      "internetWater": true,
+      "electricity": "included",
+      "rules": [
+        "midnight",
+        "noGuests",
+        "cleaning"
+      ],
+      "governorate": "cairo",
+      "district": "hadayek-helwan",
+      "street": "شارع السلام",
+      "ar": {
+        "title": "سرير في غرفة مشتركة في حدائق حلوان",
+        "area": "حدائق حلوان، القاهرة",
+        "address": "شارع السلام، حدائق حلوان، القاهرة · موقع تقريبي",
+        "headline": "قريب من كل ما تحتاجه",
+        "desc": "سرير في غرفة لطالبتين، بسريرين وخزانتين منفصلتين، داخل شقة نظيفة ومنظمة. مفروشة وبها واي فاي، مروحة ومطبخ للاستخدام. قريبة من مترو حدائق حلوان، والوصول إلى الجامعة يستغرق حوالي 22 دقيقة. الدور 1.",
+        "stop": "مترو حدائق حلوان"
+      },
+      "en": {
+        "title": "Shared room bed in Hadayek Helwan",
+        "area": "Hadayek Helwan, Cairo",
+        "address": "El Salam Street, Hadayek Helwan, Cairo · approximate location",
+        "headline": "Close to everything you need",
+        "desc": "A bed in a room for two female students, with two beds and two separate wardrobes, inside a tidy apartment. It is furnished, with Wi-Fi, a fan and kitchen access. Close to Hadayek Helwan Metro; the trip to the university takes about 22 minutes. Floor 1.",
+        "stop": "Hadayek Helwan Metro"
+      }
+    },
+    {
+      "id": "cu-01",
+      "uni": 0,
+      "landlord": 4,
+      "price": 1500,
+      "deposit": 1500,
+      "gender": "women",
+      "room": "shared",
+      "amenities": [
+        "wifi",
+        "fan",
+        "furnished",
+        "kitchen"
+      ],
+      "by": "walk",
+      "walk": 13,
+      "metro": 4,
+      "shop": 1,
+      "lat": 30.0345,
+      "lng": 31.2075,
+      "photos": [
+        0,
+        1,
+        2
+      ],
+      "added": "2026-11-05T09:00:00.000Z",
+      "residents": 3,
+      "floor": 1,
+      "elevator": false,
+      "minStay": 3,
+      "internetWater": true,
+      "electricity": "included",
+      "rules": [
+        "midnight",
+        "cleaning",
+        "noGuests"
+      ],
+      "governorate": "giza",
+      "district": "dokki",
+      "street": "حي الدقي",
+      "ar": {
+        "title": "سرير في غرفة مشتركة في الدقي قرب جامعة القاهرة",
+        "area": "الدقي، الجيزة",
+        "address": "الدقي، الجيزة · موقع تقريبي",
+        "headline": "قريب من الجامعة",
+        "desc": "سرير في غرفة مشتركة للطالبات في الدقي. المتاح: واي فاي، مروحة، فرش، مطبخ. حوالي 13 دقيقة سيرًا إلى جامعة القاهرة. الدور 1.",
+        "stop": "موقف المواصلات"
+      },
+      "en": {
+        "title": "Shared room bed in Dokki near Cairo University",
+        "area": "Dokki, Giza",
+        "address": "Dokki, Giza · approximate location",
+        "headline": "Close to the university",
+        "desc": "Shared room bed for female students in Dokki. Includes Wi-Fi, a fan, furniture, a kitchen. About 13 minutes on foot to Cairo University. Floor 1.",
+        "stop": "Transport stop"
+      }
+    },
+    {
+      "id": "cu-02",
+      "uni": 0,
+      "landlord": 4,
+      "price": 2800,
+      "deposit": 2800,
+      "gender": "men",
+      "room": "private",
+      "amenities": [
+        "wifi",
+        "ac",
+        "furnished",
+        "kitchen"
+      ],
+      "by": "walk",
+      "walk": 14,
+      "metro": 5,
+      "shop": 2,
+      "lat": 30.0354,
+      "lng": 31.2086,
+      "photos": [
+        1,
+        2,
+        0
+      ],
+      "added": "2026-11-07T09:00:00.000Z",
+      "residents": 3,
+      "floor": 2,
+      "elevator": false,
+      "minStay": 6,
+      "internetWater": true,
+      "electricity": "shared",
+      "rules": [
+        "midnight",
+        "cleaning",
+        "noGuests"
+      ],
+      "governorate": "giza",
+      "district": "dokki",
+      "street": "حي الدقي",
+      "ar": {
+        "title": "غرفة خاصة في الدقي قرب جامعة القاهرة",
+        "area": "الدقي، الجيزة",
+        "address": "الدقي، الجيزة · موقع تقريبي",
+        "headline": "قريب من الجامعة",
+        "desc": "غرفة خاصة للطلاب في الدقي. المتاح: واي فاي، تكييف، فرش، مطبخ. حوالي 14 دقيقة سيرًا إلى جامعة القاهرة. الدور 2.",
+        "stop": "موقف المواصلات"
+      },
+      "en": {
+        "title": "Private room in Dokki near Cairo University",
+        "area": "Dokki, Giza",
+        "address": "Dokki, Giza · approximate location",
+        "headline": "Close to the university",
+        "desc": "Private room for male students in Dokki. Includes Wi-Fi, air conditioning, furniture, a kitchen. About 14 minutes on foot to Cairo University. Floor 2.",
+        "stop": "Transport stop"
+      }
+    },
+    {
+      "id": "cu-03",
+      "uni": 0,
+      "landlord": 4,
+      "price": 3200,
+      "deposit": 3200,
+      "gender": "women",
+      "room": "private",
+      "amenities": [
+        "wifi",
+        "ac",
+        "furnished",
+        "laundry",
+        "kitchen"
+      ],
+      "by": "walk",
+      "walk": 11,
+      "metro": 6,
+      "shop": 3,
+      "lat": 30.0336,
+      "lng": 31.2086,
+      "photos": [
+        2,
+        0,
+        1
+      ],
+      "added": "2026-11-09T09:00:00.000Z",
+      "residents": 3,
+      "floor": 3,
+      "elevator": false,
+      "minStay": 3,
+      "internetWater": true,
+      "electricity": "shared",
+      "rules": [
+        "midnight",
+        "cleaning",
+        "noGuests"
+      ],
+      "governorate": "giza",
+      "district": "dokki",
+      "street": "حي الدقي",
+      "ar": {
+        "title": "غرفة خاصة في الدقي قرب جامعة القاهرة",
+        "area": "الدقي، الجيزة",
+        "address": "الدقي، الجيزة · موقع تقريبي",
+        "headline": "قريب من الجامعة",
+        "desc": "غرفة خاصة للطالبات في الدقي. المتاح: واي فاي، تكييف، فرش، غسالة، مطبخ. حوالي 11 دقيقة سيرًا إلى جامعة القاهرة. الدور 3.",
+        "stop": "موقف المواصلات"
+      },
+      "en": {
+        "title": "Private room in Dokki near Cairo University",
+        "area": "Dokki, Giza",
+        "address": "Dokki, Giza · approximate location",
+        "headline": "Close to the university",
+        "desc": "Private room for female students in Dokki. Includes Wi-Fi, air conditioning, furniture, a washing machine, a kitchen. About 11 minutes on foot to Cairo University. Floor 3.",
+        "stop": "Transport stop"
+      }
+    },
+    {
+      "id": "cu-04",
+      "uni": 0,
+      "landlord": 4,
+      "price": 1800,
+      "deposit": 1800,
+      "gender": "men",
+      "room": "shared",
+      "amenities": [
+        "wifi",
+        "fan",
+        "furnished",
+        "laundry"
+      ],
+      "by": "walk",
+      "walk": 15,
+      "metro": 7,
+      "shop": 4,
+      "lat": 30.0354,
+      "lng": 31.2064,
+      "photos": [
+        0,
+        1,
+        2
+      ],
+      "added": "2026-11-11T09:00:00.000Z",
+      "residents": 3,
+      "floor": 4,
+      "elevator": true,
+      "minStay": 6,
+      "internetWater": true,
+      "electricity": "included",
+      "rules": [
+        "midnight",
+        "cleaning",
+        "noGuests"
+      ],
+      "governorate": "giza",
+      "district": "dokki",
+      "street": "حي الدقي",
+      "ar": {
+        "title": "سرير في غرفة مشتركة في الدقي قرب جامعة القاهرة",
+        "area": "الدقي، الجيزة",
+        "address": "الدقي، الجيزة · موقع تقريبي",
+        "headline": "قريب من الجامعة",
+        "desc": "سرير في غرفة مشتركة للطلاب في الدقي. المتاح: واي فاي، مروحة، فرش، غسالة. حوالي 15 دقيقة سيرًا إلى جامعة القاهرة. الدور 4.",
+        "stop": "موقف المواصلات"
+      },
+      "en": {
+        "title": "Shared room bed in Dokki near Cairo University",
+        "area": "Dokki, Giza",
+        "address": "Dokki, Giza · approximate location",
+        "headline": "Close to the university",
+        "desc": "Shared room bed for male students in Dokki. Includes Wi-Fi, a fan, furniture, a washing machine. About 15 minutes on foot to Cairo University. Floor 4.",
+        "stop": "Transport stop"
+      }
+    },
+    {
+      "id": "cu-05",
+      "uni": 0,
+      "landlord": 4,
+      "price": 6000,
+      "deposit": 6000,
+      "gender": "any",
+      "room": "entire",
+      "amenities": [
+        "wifi",
+        "ac",
+        "furnished",
+        "laundry",
+        "kitchen"
+      ],
+      "by": "walk",
+      "walk": 12,
+      "metro": 8,
+      "shop": 1,
+      "lat": 30.0336,
+      "lng": 31.2064,
+      "photos": [
+        1,
+        2,
+        0
+      ],
+      "added": "2026-11-13T09:00:00.000Z",
+      "residents": 4,
+      "floor": 5,
+      "elevator": true,
+      "minStay": 3,
+      "internetWater": true,
+      "electricity": "shared",
+      "rules": [
+        "quiet",
+        "cleaning",
+        "noSmoking"
+      ],
+      "governorate": "giza",
+      "district": "dokki",
+      "street": "حي الدقي",
+      "ar": {
+        "title": "شقة كاملة في الدقي قرب جامعة القاهرة",
+        "area": "الدقي، الجيزة",
+        "address": "الدقي، الجيزة · موقع تقريبي",
+        "headline": "قريب من الجامعة",
+        "desc": "شقة كاملة لمجموعة من الأصدقاء في الدقي. المتاح: واي فاي، تكييف، فرش، غسالة، مطبخ. حوالي 12 دقيقة سيرًا إلى جامعة القاهرة. الدور 5.",
+        "stop": "موقف المواصلات"
+      },
+      "en": {
+        "title": "Full apartment in Dokki near Cairo University",
+        "area": "Dokki, Giza",
+        "address": "Dokki, Giza · approximate location",
+        "headline": "Close to the university",
+        "desc": "Full apartment for a group of friends in Dokki. Includes Wi-Fi, air conditioning, furniture, a washing machine, a kitchen. About 12 minutes on foot to Cairo University. Floor 5.",
+        "stop": "Transport stop"
+      }
+    },
+    {
+      "id": "cu-06",
+      "uni": 0,
+      "landlord": 4,
+      "price": 2400,
+      "deposit": 2400,
+      "gender": "women",
+      "room": "private",
+      "amenities": [
+        "fan",
+        "furnished",
+        "kitchen"
+      ],
+      "by": "walk",
+      "walk": 16,
+      "metro": 9,
+      "shop": 2,
+      "lat": 30.0363,
+      "lng": 31.2075,
+      "photos": [
+        2,
+        0,
+        1
+      ],
+      "added": "2026-11-15T09:00:00.000Z",
+      "residents": 3,
+      "floor": 1,
+      "elevator": false,
+      "minStay": 6,
+      "internetWater": false,
+      "electricity": "shared",
+      "rules": [
+        "midnight",
+        "cleaning",
+        "noGuests"
+      ],
+      "governorate": "giza",
+      "district": "dokki",
+      "street": "حي الدقي",
+      "ar": {
+        "title": "غرفة خاصة في الدقي قرب جامعة القاهرة",
+        "area": "الدقي، الجيزة",
+        "address": "الدقي، الجيزة · موقع تقريبي",
+        "headline": "قريب من الجامعة",
+        "desc": "غرفة خاصة للطالبات في الدقي. المتاح: مروحة، فرش، مطبخ. حوالي 16 دقيقة سيرًا إلى جامعة القاهرة. الدور 1.",
+        "stop": "موقف المواصلات"
+      },
+      "en": {
+        "title": "Private room in Dokki near Cairo University",
+        "area": "Dokki, Giza",
+        "address": "Dokki, Giza · approximate location",
+        "headline": "Close to the university",
+        "desc": "Private room for female students in Dokki. Includes a fan, furniture, a kitchen. About 16 minutes on foot to Cairo University. Floor 1.",
+        "stop": "Transport stop"
+      }
+    },
+    {
+      "id": "cu-07",
+      "uni": 0,
+      "landlord": 4,
+      "price": 2100,
+      "deposit": 2100,
+      "gender": "women",
+      "room": "shared",
+      "amenities": [
+        "wifi",
+        "ac",
+        "furnished",
+        "laundry",
+        "kitchen"
+      ],
+      "by": "walk",
+      "walk": 22,
+      "metro": 4,
+      "shop": 3,
+      "lat": 30.0185,
+      "lng": 31.1975,
+      "photos": [
+        0,
+        1,
+        2
+      ],
+      "added": "2026-11-17T09:00:00.000Z",
+      "residents": 3,
+      "floor": 2,
+      "elevator": false,
+      "minStay": 3,
+      "internetWater": true,
+      "electricity": "included",
+      "rules": [
+        "midnight",
+        "cleaning",
+        "noGuests"
+      ],
+      "governorate": "giza",
+      "district": "faisal",
+      "street": "حي فيصل",
+      "ar": {
+        "title": "سرير في غرفة مشتركة في فيصل قرب جامعة القاهرة",
+        "area": "فيصل، الجيزة",
+        "address": "فيصل، الجيزة · موقع تقريبي",
+        "headline": "قريب من الجامعة",
+        "desc": "سرير في غرفة مشتركة للطالبات في فيصل. المتاح: واي فاي، تكييف، فرش، غسالة، مطبخ. حوالي 22 دقيقة سيرًا إلى جامعة القاهرة. الدور 2.",
+        "stop": "موقف المواصلات"
+      },
+      "en": {
+        "title": "Shared room bed in Faisal near Cairo University",
+        "area": "Faisal, Giza",
+        "address": "Faisal, Giza · approximate location",
+        "headline": "Close to the university",
+        "desc": "Shared room bed for female students in Faisal. Includes Wi-Fi, air conditioning, furniture, a washing machine, a kitchen. About 22 minutes on foot to Cairo University. Floor 2.",
+        "stop": "Transport stop"
+      }
+    },
+    {
+      "id": "cu-08",
+      "uni": 0,
+      "landlord": 4,
+      "price": 3800,
+      "deposit": 3800,
+      "gender": "men",
+      "room": "private",
+      "amenities": [
+        "wifi",
+        "ac",
+        "fan",
+        "furnished",
+        "laundry",
+        "kitchen"
+      ],
+      "by": "walk",
+      "walk": 20,
+      "metro": 5,
+      "shop": 4,
+      "lat": 30.0194,
+      "lng": 31.1986,
+      "photos": [
+        1,
+        2,
+        0
+      ],
+      "added": "2026-11-19T09:00:00.000Z",
+      "residents": 3,
+      "floor": 3,
+      "elevator": false,
+      "minStay": 6,
+      "internetWater": true,
+      "electricity": "shared",
+      "rules": [
+        "midnight",
+        "cleaning",
+        "noGuests"
+      ],
+      "governorate": "giza",
+      "district": "faisal",
+      "street": "حي فيصل",
+      "ar": {
+        "title": "غرفة خاصة في فيصل قرب جامعة القاهرة",
+        "area": "فيصل، الجيزة",
+        "address": "فيصل، الجيزة · موقع تقريبي",
+        "headline": "قريب من الجامعة",
+        "desc": "غرفة خاصة للطلاب في فيصل. المتاح: واي فاي، تكييف، مروحة، فرش، غسالة، مطبخ. حوالي 20 دقيقة سيرًا إلى جامعة القاهرة. الدور 3.",
+        "stop": "موقف المواصلات"
+      },
+      "en": {
+        "title": "Private room in Faisal near Cairo University",
+        "area": "Faisal, Giza",
+        "address": "Faisal, Giza · approximate location",
+        "headline": "Close to the university",
+        "desc": "Private room for male students in Faisal. Includes Wi-Fi, air conditioning, a fan, furniture, a washing machine, a kitchen. About 20 minutes on foot to Cairo University. Floor 3.",
+        "stop": "Transport stop"
+      }
+    },
+    {
+      "id": "cu-09",
+      "uni": 0,
+      "landlord": 4,
+      "price": 7400,
+      "deposit": 7400,
+      "gender": "any",
+      "room": "entire",
+      "amenities": [
+        "wifi",
+        "ac",
+        "fan",
+        "laundry",
+        "kitchen"
+      ],
+      "by": "walk",
+      "walk": 22,
+      "metro": 6,
+      "shop": 1,
+      "lat": 30.0176,
+      "lng": 31.1986,
+      "photos": [
+        2,
+        0,
+        1
+      ],
+      "added": "2026-11-21T09:00:00.000Z",
+      "residents": 4,
+      "floor": 4,
+      "elevator": true,
+      "minStay": 3,
+      "internetWater": true,
+      "electricity": "shared",
+      "rules": [
+        "quiet",
+        "cleaning",
+        "noSmoking"
+      ],
+      "governorate": "giza",
+      "district": "faisal",
+      "street": "حي فيصل",
+      "ar": {
+        "title": "شقة كاملة في فيصل قرب جامعة القاهرة",
+        "area": "فيصل، الجيزة",
+        "address": "فيصل، الجيزة · موقع تقريبي",
+        "headline": "قريب من الجامعة",
+        "desc": "شقة كاملة لمجموعة من الأصدقاء في فيصل. المتاح: واي فاي، تكييف، مروحة، غسالة، مطبخ. حوالي 22 دقيقة سيرًا إلى جامعة القاهرة. الدور 4.",
+        "stop": "موقف المواصلات"
+      },
+      "en": {
+        "title": "Full apartment in Faisal near Cairo University",
+        "area": "Faisal, Giza",
+        "address": "Faisal, Giza · approximate location",
+        "headline": "Close to the university",
+        "desc": "Full apartment for a group of friends in Faisal. Includes Wi-Fi, air conditioning, a fan, a washing machine, a kitchen. About 22 minutes on foot to Cairo University. Floor 4.",
+        "stop": "Transport stop"
+      }
+    },
+    {
+      "id": "cu-10",
+      "uni": 0,
+      "landlord": 4,
+      "price": 1300,
+      "deposit": 1300,
+      "gender": "men",
+      "room": "shared",
+      "amenities": [
+        "fan",
+        "furnished",
+        "kitchen"
+      ],
+      "by": "walk",
+      "walk": 22,
+      "metro": 7,
+      "shop": 2,
+      "lat": 30.0194,
+      "lng": 31.1964,
+      "photos": [
+        0,
+        1,
+        2
+      ],
+      "added": "2026-11-23T09:00:00.000Z",
+      "residents": 3,
+      "floor": 5,
+      "elevator": true,
+      "minStay": 6,
+      "internetWater": false,
+      "electricity": "included",
+      "rules": [
+        "midnight",
+        "cleaning",
+        "noGuests"
+      ],
+      "governorate": "giza",
+      "district": "faisal",
+      "street": "حي فيصل",
+      "ar": {
+        "title": "سرير في غرفة مشتركة في فيصل قرب جامعة القاهرة",
+        "area": "فيصل، الجيزة",
+        "address": "فيصل، الجيزة · موقع تقريبي",
+        "headline": "قريب من الجامعة",
+        "desc": "سرير في غرفة مشتركة للطلاب في فيصل. المتاح: مروحة، فرش، مطبخ. حوالي 22 دقيقة سيرًا إلى جامعة القاهرة. الدور 5.",
+        "stop": "موقف المواصلات"
+      },
+      "en": {
+        "title": "Shared room bed in Faisal near Cairo University",
+        "area": "Faisal, Giza",
+        "address": "Faisal, Giza · approximate location",
+        "headline": "Close to the university",
+        "desc": "Shared room bed for male students in Faisal. Includes a fan, furniture, a kitchen. About 22 minutes on foot to Cairo University. Floor 5.",
+        "stop": "Transport stop"
+      }
+    },
+    {
+      "id": "asu-01",
+      "uni": 1,
+      "landlord": 5,
+      "price": 1600,
+      "deposit": 1600,
+      "gender": "women",
+      "room": "shared",
+      "amenities": [
+        "wifi",
+        "fan",
+        "furnished",
+        "kitchen"
+      ],
+      "by": "walk",
+      "walk": 10,
+      "metro": 4,
+      "shop": 1,
+      "lat": 30.0715,
+      "lng": 31.2815,
+      "photos": [
+        0,
+        1,
+        2
+      ],
+      "added": "2026-11-05T09:00:00.000Z",
+      "residents": 3,
+      "floor": 1,
+      "elevator": false,
+      "minStay": 3,
+      "internetWater": true,
+      "electricity": "included",
+      "rules": [
+        "midnight",
+        "cleaning",
+        "noGuests"
+      ],
+      "governorate": "cairo",
+      "district": "abbasia",
+      "street": "حي العباسية",
+      "ar": {
+        "title": "سرير في غرفة مشتركة في العباسية قرب جامعة عين شمس",
+        "area": "العباسية، القاهرة",
+        "address": "العباسية، القاهرة · موقع تقريبي",
+        "headline": "قريب من الجامعة",
+        "desc": "سرير في غرفة مشتركة للطالبات في العباسية. المتاح: واي فاي، مروحة، فرش، مطبخ. حوالي 10 دقيقة سيرًا إلى جامعة عين شمس. الدور 1.",
+        "stop": "موقف المواصلات"
+      },
+      "en": {
+        "title": "Shared room bed in Abbasia near Ain Shams University",
+        "area": "Abbasia, Cairo",
+        "address": "Abbasia, Cairo · approximate location",
+        "headline": "Close to the university",
+        "desc": "Shared room bed for female students in Abbasia. Includes Wi-Fi, a fan, furniture, a kitchen. About 10 minutes on foot to Ain Shams University. Floor 1.",
+        "stop": "Transport stop"
+      }
+    },
+    {
+      "id": "asu-02",
+      "uni": 1,
+      "landlord": 5,
+      "price": 2900,
+      "deposit": 2900,
+      "gender": "men",
+      "room": "private",
+      "amenities": [
+        "wifi",
+        "ac",
+        "furnished",
+        "kitchen"
+      ],
+      "by": "walk",
+      "walk": 9,
+      "metro": 5,
+      "shop": 2,
+      "lat": 30.0724,
+      "lng": 31.2826,
+      "photos": [
+        1,
+        2,
+        0
+      ],
+      "added": "2026-11-07T09:00:00.000Z",
+      "residents": 3,
+      "floor": 2,
+      "elevator": false,
+      "minStay": 6,
+      "internetWater": true,
+      "electricity": "shared",
+      "rules": [
+        "midnight",
+        "cleaning",
+        "noGuests"
+      ],
+      "governorate": "cairo",
+      "district": "abbasia",
+      "street": "حي العباسية",
+      "ar": {
+        "title": "غرفة خاصة في العباسية قرب جامعة عين شمس",
+        "area": "العباسية، القاهرة",
+        "address": "العباسية، القاهرة · موقع تقريبي",
+        "headline": "قريب من الجامعة",
+        "desc": "غرفة خاصة للطلاب في العباسية. المتاح: واي فاي، تكييف، فرش، مطبخ. حوالي 9 دقيقة سيرًا إلى جامعة عين شمس. الدور 2.",
+        "stop": "موقف المواصلات"
+      },
+      "en": {
+        "title": "Private room in Abbasia near Ain Shams University",
+        "area": "Abbasia, Cairo",
+        "address": "Abbasia, Cairo · approximate location",
+        "headline": "Close to the university",
+        "desc": "Private room for male students in Abbasia. Includes Wi-Fi, air conditioning, furniture, a kitchen. About 9 minutes on foot to Ain Shams University. Floor 2.",
+        "stop": "Transport stop"
+      }
+    },
+    {
+      "id": "asu-03",
+      "uni": 1,
+      "landlord": 5,
+      "price": 3300,
+      "deposit": 3300,
+      "gender": "women",
+      "room": "private",
+      "amenities": [
+        "wifi",
+        "ac",
+        "furnished",
+        "laundry",
+        "kitchen"
+      ],
+      "by": "walk",
+      "walk": 12,
+      "metro": 6,
+      "shop": 3,
+      "lat": 30.0706,
+      "lng": 31.2826,
+      "photos": [
+        2,
+        0,
+        1
+      ],
+      "added": "2026-11-09T09:00:00.000Z",
+      "residents": 3,
+      "floor": 3,
+      "elevator": false,
+      "minStay": 3,
+      "internetWater": true,
+      "electricity": "shared",
+      "rules": [
+        "midnight",
+        "cleaning",
+        "noGuests"
+      ],
+      "governorate": "cairo",
+      "district": "abbasia",
+      "street": "حي العباسية",
+      "ar": {
+        "title": "غرفة خاصة في العباسية قرب جامعة عين شمس",
+        "area": "العباسية، القاهرة",
+        "address": "العباسية، القاهرة · موقع تقريبي",
+        "headline": "قريب من الجامعة",
+        "desc": "غرفة خاصة للطالبات في العباسية. المتاح: واي فاي، تكييف، فرش، غسالة، مطبخ. حوالي 12 دقيقة سيرًا إلى جامعة عين شمس. الدور 3.",
+        "stop": "موقف المواصلات"
+      },
+      "en": {
+        "title": "Private room in Abbasia near Ain Shams University",
+        "area": "Abbasia, Cairo",
+        "address": "Abbasia, Cairo · approximate location",
+        "headline": "Close to the university",
+        "desc": "Private room for female students in Abbasia. Includes Wi-Fi, air conditioning, furniture, a washing machine, a kitchen. About 12 minutes on foot to Ain Shams University. Floor 3.",
+        "stop": "Transport stop"
+      }
+    },
+    {
+      "id": "asu-04",
+      "uni": 1,
+      "landlord": 5,
+      "price": 1900,
+      "deposit": 1900,
+      "gender": "men",
+      "room": "shared",
+      "amenities": [
+        "wifi",
+        "fan",
+        "furnished",
+        "laundry"
+      ],
+      "by": "walk",
+      "walk": 8,
+      "metro": 7,
+      "shop": 4,
+      "lat": 30.0724,
+      "lng": 31.2804,
+      "photos": [
+        0,
+        1,
+        2
+      ],
+      "added": "2026-11-11T09:00:00.000Z",
+      "residents": 3,
+      "floor": 4,
+      "elevator": true,
+      "minStay": 6,
+      "internetWater": true,
+      "electricity": "included",
+      "rules": [
+        "midnight",
+        "cleaning",
+        "noGuests"
+      ],
+      "governorate": "cairo",
+      "district": "abbasia",
+      "street": "حي العباسية",
+      "ar": {
+        "title": "سرير في غرفة مشتركة في العباسية قرب جامعة عين شمس",
+        "area": "العباسية، القاهرة",
+        "address": "العباسية، القاهرة · موقع تقريبي",
+        "headline": "قريب من الجامعة",
+        "desc": "سرير في غرفة مشتركة للطلاب في العباسية. المتاح: واي فاي، مروحة، فرش، غسالة. حوالي 8 دقيقة سيرًا إلى جامعة عين شمس. الدور 4.",
+        "stop": "موقف المواصلات"
+      },
+      "en": {
+        "title": "Shared room bed in Abbasia near Ain Shams University",
+        "area": "Abbasia, Cairo",
+        "address": "Abbasia, Cairo · approximate location",
+        "headline": "Close to the university",
+        "desc": "Shared room bed for male students in Abbasia. Includes Wi-Fi, a fan, furniture, a washing machine. About 8 minutes on foot to Ain Shams University. Floor 4.",
+        "stop": "Transport stop"
+      }
+    },
+    {
+      "id": "asu-05",
+      "uni": 1,
+      "landlord": 5,
+      "price": 6100,
+      "deposit": 6100,
+      "gender": "any",
+      "room": "entire",
+      "amenities": [
+        "wifi",
+        "ac",
+        "furnished",
+        "laundry",
+        "kitchen"
+      ],
+      "by": "walk",
+      "walk": 11,
+      "metro": 8,
+      "shop": 1,
+      "lat": 30.0706,
+      "lng": 31.2804,
+      "photos": [
+        1,
+        2,
+        0
+      ],
+      "added": "2026-11-13T09:00:00.000Z",
+      "residents": 4,
+      "floor": 5,
+      "elevator": true,
+      "minStay": 3,
+      "internetWater": true,
+      "electricity": "shared",
+      "rules": [
+        "quiet",
+        "cleaning",
+        "noSmoking"
+      ],
+      "governorate": "cairo",
+      "district": "abbasia",
+      "street": "حي العباسية",
+      "ar": {
+        "title": "شقة كاملة في العباسية قرب جامعة عين شمس",
+        "area": "العباسية، القاهرة",
+        "address": "العباسية، القاهرة · موقع تقريبي",
+        "headline": "قريب من الجامعة",
+        "desc": "شقة كاملة لمجموعة من الأصدقاء في العباسية. المتاح: واي فاي، تكييف، فرش، غسالة، مطبخ. حوالي 11 دقيقة سيرًا إلى جامعة عين شمس. الدور 5.",
+        "stop": "موقف المواصلات"
+      },
+      "en": {
+        "title": "Full apartment in Abbasia near Ain Shams University",
+        "area": "Abbasia, Cairo",
+        "address": "Abbasia, Cairo · approximate location",
+        "headline": "Close to the university",
+        "desc": "Full apartment for a group of friends in Abbasia. Includes Wi-Fi, air conditioning, furniture, a washing machine, a kitchen. About 11 minutes on foot to Ain Shams University. Floor 5.",
+        "stop": "Transport stop"
+      }
+    },
+    {
+      "id": "asu-06",
+      "uni": 1,
+      "landlord": 5,
+      "price": 2500,
+      "deposit": 2500,
+      "gender": "women",
+      "room": "private",
+      "amenities": [
+        "fan",
+        "furnished",
+        "kitchen"
+      ],
+      "by": "walk",
+      "walk": 7,
+      "metro": 9,
+      "shop": 2,
+      "lat": 30.0733,
+      "lng": 31.2815,
+      "photos": [
+        2,
+        0,
+        1
+      ],
+      "added": "2026-11-15T09:00:00.000Z",
+      "residents": 3,
+      "floor": 1,
+      "elevator": false,
+      "minStay": 6,
+      "internetWater": false,
+      "electricity": "shared",
+      "rules": [
+        "midnight",
+        "cleaning",
+        "noGuests"
+      ],
+      "governorate": "cairo",
+      "district": "abbasia",
+      "street": "حي العباسية",
+      "ar": {
+        "title": "غرفة خاصة في العباسية قرب جامعة عين شمس",
+        "area": "العباسية، القاهرة",
+        "address": "العباسية، القاهرة · موقع تقريبي",
+        "headline": "قريب من الجامعة",
+        "desc": "غرفة خاصة للطالبات في العباسية. المتاح: مروحة، فرش، مطبخ. حوالي 7 دقيقة سيرًا إلى جامعة عين شمس. الدور 1.",
+        "stop": "موقف المواصلات"
+      },
+      "en": {
+        "title": "Private room in Abbasia near Ain Shams University",
+        "area": "Abbasia, Cairo",
+        "address": "Abbasia, Cairo · approximate location",
+        "headline": "Close to the university",
+        "desc": "Private room for female students in Abbasia. Includes a fan, furniture, a kitchen. About 7 minutes on foot to Ain Shams University. Floor 1.",
+        "stop": "Transport stop"
+      }
+    },
+    {
+      "id": "asu-07",
+      "uni": 1,
+      "landlord": 5,
+      "price": 2200,
+      "deposit": 2200,
+      "gender": "women",
+      "room": "shared",
+      "amenities": [
+        "wifi",
+        "ac",
+        "furnished",
+        "laundry",
+        "kitchen"
+      ],
+      "by": "walk",
+      "walk": 11,
+      "metro": 4,
+      "shop": 3,
+      "lat": 30.0715,
+      "lng": 31.2837,
+      "photos": [
+        0,
+        1,
+        2
+      ],
+      "added": "2026-11-17T09:00:00.000Z",
+      "residents": 3,
+      "floor": 2,
+      "elevator": false,
+      "minStay": 3,
+      "internetWater": true,
+      "electricity": "included",
+      "rules": [
+        "midnight",
+        "cleaning",
+        "noGuests"
+      ],
+      "governorate": "cairo",
+      "district": "abbasia",
+      "street": "حي العباسية",
+      "ar": {
+        "title": "سرير في غرفة مشتركة في العباسية قرب جامعة عين شمس",
+        "area": "العباسية، القاهرة",
+        "address": "العباسية، القاهرة · موقع تقريبي",
+        "headline": "قريب من الجامعة",
+        "desc": "سرير في غرفة مشتركة للطالبات في العباسية. المتاح: واي فاي، تكييف، فرش، غسالة، مطبخ. حوالي 11 دقيقة سيرًا إلى جامعة عين شمس. الدور 2.",
+        "stop": "موقف المواصلات"
+      },
+      "en": {
+        "title": "Shared room bed in Abbasia near Ain Shams University",
+        "area": "Abbasia, Cairo",
+        "address": "Abbasia, Cairo · approximate location",
+        "headline": "Close to the university",
+        "desc": "Shared room bed for female students in Abbasia. Includes Wi-Fi, air conditioning, furniture, a washing machine, a kitchen. About 11 minutes on foot to Ain Shams University. Floor 2.",
+        "stop": "Transport stop"
+      }
+    },
+    {
+      "id": "asu-08",
+      "uni": 1,
+      "landlord": 5,
+      "price": 3900,
+      "deposit": 3900,
+      "gender": "men",
+      "room": "private",
+      "amenities": [
+        "wifi",
+        "ac",
+        "fan",
+        "furnished",
+        "laundry",
+        "kitchen"
+      ],
+      "by": "walk",
+      "walk": 32,
+      "metro": 5,
+      "shop": 4,
+      "lat": 30.0855,
+      "lng": 31.2985,
+      "photos": [
+        1,
+        2,
+        0
+      ],
+      "added": "2026-11-19T09:00:00.000Z",
+      "residents": 3,
+      "floor": 3,
+      "elevator": false,
+      "minStay": 6,
+      "internetWater": true,
+      "electricity": "shared",
+      "rules": [
+        "midnight",
+        "cleaning",
+        "noGuests"
+      ],
+      "governorate": "cairo",
+      "district": "heliopolis",
+      "street": "حي مصر الجديدة",
+      "ar": {
+        "title": "غرفة خاصة في مصر الجديدة قرب جامعة عين شمس",
+        "area": "مصر الجديدة، القاهرة",
+        "address": "مصر الجديدة، القاهرة · موقع تقريبي",
+        "headline": "قريب من الجامعة",
+        "desc": "غرفة خاصة للطلاب في مصر الجديدة. المتاح: واي فاي، تكييف، مروحة، فرش، غسالة، مطبخ. حوالي 32 دقيقة سيرًا إلى جامعة عين شمس. الدور 3.",
+        "stop": "موقف المواصلات"
+      },
+      "en": {
+        "title": "Private room in Heliopolis near Ain Shams University",
+        "area": "Heliopolis, Cairo",
+        "address": "Heliopolis, Cairo · approximate location",
+        "headline": "Close to the university",
+        "desc": "Private room for male students in Heliopolis. Includes Wi-Fi, air conditioning, a fan, furniture, a washing machine, a kitchen. About 32 minutes on foot to Ain Shams University. Floor 3.",
+        "stop": "Transport stop"
+      }
+    },
+    {
+      "id": "asu-09",
+      "uni": 1,
+      "landlord": 5,
+      "price": 7500,
+      "deposit": 7500,
+      "gender": "any",
+      "room": "entire",
+      "amenities": [
+        "wifi",
+        "ac",
+        "fan",
+        "laundry",
+        "kitchen"
+      ],
+      "by": "walk",
+      "walk": 34,
+      "metro": 6,
+      "shop": 1,
+      "lat": 30.0864,
+      "lng": 31.2996,
+      "photos": [
+        2,
+        0,
+        1
+      ],
+      "added": "2026-11-21T09:00:00.000Z",
+      "residents": 4,
+      "floor": 4,
+      "elevator": true,
+      "minStay": 3,
+      "internetWater": true,
+      "electricity": "shared",
+      "rules": [
+        "quiet",
+        "cleaning",
+        "noSmoking"
+      ],
+      "governorate": "cairo",
+      "district": "heliopolis",
+      "street": "حي مصر الجديدة",
+      "ar": {
+        "title": "شقة كاملة في مصر الجديدة قرب جامعة عين شمس",
+        "area": "مصر الجديدة، القاهرة",
+        "address": "مصر الجديدة، القاهرة · موقع تقريبي",
+        "headline": "قريب من الجامعة",
+        "desc": "شقة كاملة لمجموعة من الأصدقاء في مصر الجديدة. المتاح: واي فاي، تكييف، مروحة، غسالة، مطبخ. حوالي 34 دقيقة سيرًا إلى جامعة عين شمس. الدور 4.",
+        "stop": "موقف المواصلات"
+      },
+      "en": {
+        "title": "Full apartment in Heliopolis near Ain Shams University",
+        "area": "Heliopolis, Cairo",
+        "address": "Heliopolis, Cairo · approximate location",
+        "headline": "Close to the university",
+        "desc": "Full apartment for a group of friends in Heliopolis. Includes Wi-Fi, air conditioning, a fan, a washing machine, a kitchen. About 34 minutes on foot to Ain Shams University. Floor 4.",
+        "stop": "Transport stop"
+      }
+    },
+    {
+      "id": "asu-10",
+      "uni": 1,
+      "landlord": 5,
+      "price": 1400,
+      "deposit": 1400,
+      "gender": "men",
+      "room": "shared",
+      "amenities": [
+        "fan",
+        "furnished",
+        "kitchen"
+      ],
+      "by": "walk",
+      "walk": 32,
+      "metro": 7,
+      "shop": 2,
+      "lat": 30.0846,
+      "lng": 31.2996,
+      "photos": [
+        0,
+        1,
+        2
+      ],
+      "added": "2026-11-23T09:00:00.000Z",
+      "residents": 3,
+      "floor": 5,
+      "elevator": true,
+      "minStay": 6,
+      "internetWater": false,
+      "electricity": "included",
+      "rules": [
+        "midnight",
+        "cleaning",
+        "noGuests"
+      ],
+      "governorate": "cairo",
+      "district": "heliopolis",
+      "street": "حي مصر الجديدة",
+      "ar": {
+        "title": "سرير في غرفة مشتركة في مصر الجديدة قرب جامعة عين شمس",
+        "area": "مصر الجديدة، القاهرة",
+        "address": "مصر الجديدة، القاهرة · موقع تقريبي",
+        "headline": "قريب من الجامعة",
+        "desc": "سرير في غرفة مشتركة للطلاب في مصر الجديدة. المتاح: مروحة، فرش، مطبخ. حوالي 32 دقيقة سيرًا إلى جامعة عين شمس. الدور 5.",
+        "stop": "موقف المواصلات"
+      },
+      "en": {
+        "title": "Shared room bed in Heliopolis near Ain Shams University",
+        "area": "Heliopolis, Cairo",
+        "address": "Heliopolis, Cairo · approximate location",
+        "headline": "Close to the university",
+        "desc": "Shared room bed for male students in Heliopolis. Includes a fan, furniture, a kitchen. About 32 minutes on foot to Ain Shams University. Floor 5.",
+        "stop": "Transport stop"
+      }
+    },
+    {
+      "id": "alex-01",
+      "uni": 2,
+      "landlord": 6,
+      "price": 1700,
+      "deposit": 1700,
+      "gender": "women",
+      "room": "shared",
+      "amenities": [
+        "wifi",
+        "fan",
+        "furnished",
+        "kitchen"
+      ],
+      "by": "walk",
+      "walk": 6,
+      "metro": 4,
+      "shop": 1,
+      "lat": 31.2078,
+      "lng": 29.914,
+      "photos": [
+        0,
+        1,
+        2
+      ],
+      "added": "2026-11-05T09:00:00.000Z",
+      "residents": 3,
+      "floor": 1,
+      "elevator": false,
+      "minStay": 3,
+      "internetWater": true,
+      "electricity": "included",
+      "rules": [
+        "midnight",
+        "cleaning",
+        "noGuests"
+      ],
+      "governorate": "alex",
+      "district": "shatby",
+      "street": "حي الشاطبي",
+      "ar": {
+        "title": "سرير في غرفة مشتركة في الشاطبي قرب جامعة الإسكندرية",
+        "area": "الشاطبي، الإسكندرية",
+        "address": "الشاطبي، الإسكندرية · موقع تقريبي",
+        "headline": "قريب من الجامعة",
+        "desc": "سرير في غرفة مشتركة للطالبات في الشاطبي. المتاح: واي فاي، مروحة، فرش، مطبخ. حوالي 6 دقيقة سيرًا إلى جامعة الإسكندرية. الدور 1.",
+        "stop": "موقف المواصلات"
+      },
+      "en": {
+        "title": "Shared room bed in Shatby near Alexandria University",
+        "area": "Shatby, Alexandria",
+        "address": "Shatby, Alexandria · approximate location",
+        "headline": "Close to the university",
+        "desc": "Shared room bed for female students in Shatby. Includes Wi-Fi, a fan, furniture, a kitchen. About 6 minutes on foot to Alexandria University. Floor 1.",
+        "stop": "Transport stop"
+      }
+    },
+    {
+      "id": "alex-02",
+      "uni": 2,
+      "landlord": 6,
+      "price": 3000,
+      "deposit": 3000,
+      "gender": "men",
+      "room": "private",
+      "amenities": [
+        "wifi",
+        "ac",
+        "furnished",
+        "kitchen"
+      ],
+      "by": "walk",
+      "walk": 8,
+      "metro": 5,
+      "shop": 2,
+      "lat": 31.2087,
+      "lng": 29.9151,
+      "photos": [
+        1,
+        2,
+        0
+      ],
+      "added": "2026-11-07T09:00:00.000Z",
+      "residents": 3,
+      "floor": 2,
+      "elevator": false,
+      "minStay": 6,
+      "internetWater": true,
+      "electricity": "shared",
+      "rules": [
+        "midnight",
+        "cleaning",
+        "noGuests"
+      ],
+      "governorate": "alex",
+      "district": "shatby",
+      "street": "حي الشاطبي",
+      "ar": {
+        "title": "غرفة خاصة في الشاطبي قرب جامعة الإسكندرية",
+        "area": "الشاطبي، الإسكندرية",
+        "address": "الشاطبي، الإسكندرية · موقع تقريبي",
+        "headline": "قريب من الجامعة",
+        "desc": "غرفة خاصة للطلاب في الشاطبي. المتاح: واي فاي، تكييف، فرش، مطبخ. حوالي 8 دقيقة سيرًا إلى جامعة الإسكندرية. الدور 2.",
+        "stop": "موقف المواصلات"
+      },
+      "en": {
+        "title": "Private room in Shatby near Alexandria University",
+        "area": "Shatby, Alexandria",
+        "address": "Shatby, Alexandria · approximate location",
+        "headline": "Close to the university",
+        "desc": "Private room for male students in Shatby. Includes Wi-Fi, air conditioning, furniture, a kitchen. About 8 minutes on foot to Alexandria University. Floor 2.",
+        "stop": "Transport stop"
+      }
+    },
+    {
+      "id": "alex-03",
+      "uni": 2,
+      "landlord": 6,
+      "price": 3400,
+      "deposit": 3400,
+      "gender": "women",
+      "room": "private",
+      "amenities": [
+        "wifi",
+        "ac",
+        "furnished",
+        "laundry",
+        "kitchen"
+      ],
+      "by": "walk",
+      "walk": 8,
+      "metro": 6,
+      "shop": 3,
+      "lat": 31.2069,
+      "lng": 29.9151,
+      "photos": [
+        2,
+        0,
+        1
+      ],
+      "added": "2026-11-09T09:00:00.000Z",
+      "residents": 3,
+      "floor": 3,
+      "elevator": false,
+      "minStay": 3,
+      "internetWater": true,
+      "electricity": "shared",
+      "rules": [
+        "midnight",
+        "cleaning",
+        "noGuests"
+      ],
+      "governorate": "alex",
+      "district": "shatby",
+      "street": "حي الشاطبي",
+      "ar": {
+        "title": "غرفة خاصة في الشاطبي قرب جامعة الإسكندرية",
+        "area": "الشاطبي، الإسكندرية",
+        "address": "الشاطبي، الإسكندرية · موقع تقريبي",
+        "headline": "قريب من الجامعة",
+        "desc": "غرفة خاصة للطالبات في الشاطبي. المتاح: واي فاي، تكييف، فرش، غسالة، مطبخ. حوالي 8 دقيقة سيرًا إلى جامعة الإسكندرية. الدور 3.",
+        "stop": "موقف المواصلات"
+      },
+      "en": {
+        "title": "Private room in Shatby near Alexandria University",
+        "area": "Shatby, Alexandria",
+        "address": "Shatby, Alexandria · approximate location",
+        "headline": "Close to the university",
+        "desc": "Private room for female students in Shatby. Includes Wi-Fi, air conditioning, furniture, a washing machine, a kitchen. About 8 minutes on foot to Alexandria University. Floor 3.",
+        "stop": "Transport stop"
+      }
+    },
+    {
+      "id": "alex-04",
+      "uni": 2,
+      "landlord": 6,
+      "price": 2000,
+      "deposit": 2000,
+      "gender": "men",
+      "room": "shared",
+      "amenities": [
+        "wifi",
+        "fan",
+        "furnished",
+        "laundry"
+      ],
+      "by": "walk",
+      "walk": 5,
+      "metro": 7,
+      "shop": 4,
+      "lat": 31.2087,
+      "lng": 29.9129,
+      "photos": [
+        0,
+        1,
+        2
+      ],
+      "added": "2026-11-11T09:00:00.000Z",
+      "residents": 3,
+      "floor": 4,
+      "elevator": true,
+      "minStay": 6,
+      "internetWater": true,
+      "electricity": "included",
+      "rules": [
+        "midnight",
+        "cleaning",
+        "noGuests"
+      ],
+      "governorate": "alex",
+      "district": "shatby",
+      "street": "حي الشاطبي",
+      "ar": {
+        "title": "سرير في غرفة مشتركة في الشاطبي قرب جامعة الإسكندرية",
+        "area": "الشاطبي، الإسكندرية",
+        "address": "الشاطبي، الإسكندرية · موقع تقريبي",
+        "headline": "قريب من الجامعة",
+        "desc": "سرير في غرفة مشتركة للطلاب في الشاطبي. المتاح: واي فاي، مروحة، فرش، غسالة. حوالي 5 دقيقة سيرًا إلى جامعة الإسكندرية. الدور 4.",
+        "stop": "موقف المواصلات"
+      },
+      "en": {
+        "title": "Shared room bed in Shatby near Alexandria University",
+        "area": "Shatby, Alexandria",
+        "address": "Shatby, Alexandria · approximate location",
+        "headline": "Close to the university",
+        "desc": "Shared room bed for male students in Shatby. Includes Wi-Fi, a fan, furniture, a washing machine. About 5 minutes on foot to Alexandria University. Floor 4.",
+        "stop": "Transport stop"
+      }
+    },
+    {
+      "id": "alex-05",
+      "uni": 2,
+      "landlord": 6,
+      "price": 6200,
+      "deposit": 6200,
+      "gender": "any",
+      "room": "entire",
+      "amenities": [
+        "wifi",
+        "ac",
+        "furnished",
+        "laundry",
+        "kitchen"
+      ],
+      "by": "walk",
+      "walk": 18,
+      "metro": 8,
+      "shop": 1,
+      "lat": 31.199,
+      "lng": 29.915,
+      "photos": [
+        1,
+        2,
+        0
+      ],
+      "added": "2026-11-13T09:00:00.000Z",
+      "residents": 4,
+      "floor": 5,
+      "elevator": true,
+      "minStay": 3,
+      "internetWater": true,
+      "electricity": "shared",
+      "rules": [
+        "quiet",
+        "cleaning",
+        "noSmoking"
+      ],
+      "governorate": "alex",
+      "district": "moharam-bek",
+      "street": "حي محرم بك",
+      "ar": {
+        "title": "شقة كاملة في محرم بك قرب جامعة الإسكندرية",
+        "area": "محرم بك، الإسكندرية",
+        "address": "محرم بك، الإسكندرية · موقع تقريبي",
+        "headline": "قريب من الجامعة",
+        "desc": "شقة كاملة لمجموعة من الأصدقاء في محرم بك. المتاح: واي فاي، تكييف، فرش، غسالة، مطبخ. حوالي 18 دقيقة سيرًا إلى جامعة الإسكندرية. الدور 5.",
+        "stop": "موقف المواصلات"
+      },
+      "en": {
+        "title": "Full apartment in Moharam Bek near Alexandria University",
+        "area": "Moharam Bek, Alexandria",
+        "address": "Moharam Bek, Alexandria · approximate location",
+        "headline": "Close to the university",
+        "desc": "Full apartment for a group of friends in Moharam Bek. Includes Wi-Fi, air conditioning, furniture, a washing machine, a kitchen. About 18 minutes on foot to Alexandria University. Floor 5.",
+        "stop": "Transport stop"
+      }
+    },
+    {
+      "id": "alex-06",
+      "uni": 2,
+      "landlord": 6,
+      "price": 2600,
+      "deposit": 2600,
+      "gender": "women",
+      "room": "private",
+      "amenities": [
+        "fan",
+        "furnished",
+        "kitchen"
+      ],
+      "by": "walk",
+      "walk": 17,
+      "metro": 9,
+      "shop": 2,
+      "lat": 31.1999,
+      "lng": 29.9161,
+      "photos": [
+        2,
+        0,
+        1
+      ],
+      "added": "2026-11-15T09:00:00.000Z",
+      "residents": 3,
+      "floor": 1,
+      "elevator": false,
+      "minStay": 6,
+      "internetWater": false,
+      "electricity": "shared",
+      "rules": [
+        "midnight",
+        "cleaning",
+        "noGuests"
+      ],
+      "governorate": "alex",
+      "district": "moharam-bek",
+      "street": "حي محرم بك",
+      "ar": {
+        "title": "غرفة خاصة في محرم بك قرب جامعة الإسكندرية",
+        "area": "محرم بك، الإسكندرية",
+        "address": "محرم بك، الإسكندرية · موقع تقريبي",
+        "headline": "قريب من الجامعة",
+        "desc": "غرفة خاصة للطالبات في محرم بك. المتاح: مروحة، فرش، مطبخ. حوالي 17 دقيقة سيرًا إلى جامعة الإسكندرية. الدور 1.",
+        "stop": "موقف المواصلات"
+      },
+      "en": {
+        "title": "Private room in Moharam Bek near Alexandria University",
+        "area": "Moharam Bek, Alexandria",
+        "address": "Moharam Bek, Alexandria · approximate location",
+        "headline": "Close to the university",
+        "desc": "Private room for female students in Moharam Bek. Includes a fan, furniture, a kitchen. About 17 minutes on foot to Alexandria University. Floor 1.",
+        "stop": "Transport stop"
+      }
+    },
+    {
+      "id": "alex-07",
+      "uni": 2,
+      "landlord": 6,
+      "price": 2300,
+      "deposit": 2300,
+      "gender": "women",
+      "room": "shared",
+      "amenities": [
+        "wifi",
+        "ac",
+        "furnished",
+        "laundry",
+        "kitchen"
+      ],
+      "by": "walk",
+      "walk": 20,
+      "metro": 4,
+      "shop": 3,
+      "lat": 31.1981,
+      "lng": 29.9161,
+      "photos": [
+        0,
+        1,
+        2
+      ],
+      "added": "2026-11-17T09:00:00.000Z",
+      "residents": 3,
+      "floor": 2,
+      "elevator": false,
+      "minStay": 3,
+      "internetWater": true,
+      "electricity": "included",
+      "rules": [
+        "midnight",
+        "cleaning",
+        "noGuests"
+      ],
+      "governorate": "alex",
+      "district": "moharam-bek",
+      "street": "حي محرم بك",
+      "ar": {
+        "title": "سرير في غرفة مشتركة في محرم بك قرب جامعة الإسكندرية",
+        "area": "محرم بك، الإسكندرية",
+        "address": "محرم بك، الإسكندرية · موقع تقريبي",
+        "headline": "قريب من الجامعة",
+        "desc": "سرير في غرفة مشتركة للطالبات في محرم بك. المتاح: واي فاي، تكييف، فرش، غسالة، مطبخ. حوالي 20 دقيقة سيرًا إلى جامعة الإسكندرية. الدور 2.",
+        "stop": "موقف المواصلات"
+      },
+      "en": {
+        "title": "Shared room bed in Moharam Bek near Alexandria University",
+        "area": "Moharam Bek, Alexandria",
+        "address": "Moharam Bek, Alexandria · approximate location",
+        "headline": "Close to the university",
+        "desc": "Shared room bed for female students in Moharam Bek. Includes Wi-Fi, air conditioning, furniture, a washing machine, a kitchen. About 20 minutes on foot to Alexandria University. Floor 2.",
+        "stop": "Transport stop"
+      }
+    },
+    {
+      "id": "alex-08",
+      "uni": 2,
+      "landlord": 6,
+      "price": 4000,
+      "deposit": 4000,
+      "gender": "men",
+      "room": "private",
+      "amenities": [
+        "wifi",
+        "ac",
+        "fan",
+        "furnished",
+        "laundry",
+        "kitchen"
+      ],
+      "by": "walk",
+      "walk": 16,
+      "metro": 5,
+      "shop": 4,
+      "lat": 31.1999,
+      "lng": 29.9139,
+      "photos": [
+        1,
+        2,
+        0
+      ],
+      "added": "2026-11-19T09:00:00.000Z",
+      "residents": 3,
+      "floor": 3,
+      "elevator": false,
+      "minStay": 6,
+      "internetWater": true,
+      "electricity": "shared",
+      "rules": [
+        "midnight",
+        "cleaning",
+        "noGuests"
+      ],
+      "governorate": "alex",
+      "district": "moharam-bek",
+      "street": "حي محرم بك",
+      "ar": {
+        "title": "غرفة خاصة في محرم بك قرب جامعة الإسكندرية",
+        "area": "محرم بك، الإسكندرية",
+        "address": "محرم بك، الإسكندرية · موقع تقريبي",
+        "headline": "قريب من الجامعة",
+        "desc": "غرفة خاصة للطلاب في محرم بك. المتاح: واي فاي، تكييف، مروحة، فرش، غسالة، مطبخ. حوالي 16 دقيقة سيرًا إلى جامعة الإسكندرية. الدور 3.",
+        "stop": "موقف المواصلات"
+      },
+      "en": {
+        "title": "Private room in Moharam Bek near Alexandria University",
+        "area": "Moharam Bek, Alexandria",
+        "address": "Moharam Bek, Alexandria · approximate location",
+        "headline": "Close to the university",
+        "desc": "Private room for male students in Moharam Bek. Includes Wi-Fi, air conditioning, a fan, furniture, a washing machine, a kitchen. About 16 minutes on foot to Alexandria University. Floor 3.",
+        "stop": "Transport stop"
+      }
+    },
+    {
+      "id": "alex-09",
+      "uni": 2,
+      "landlord": 6,
+      "price": 7600,
+      "deposit": 7600,
+      "gender": "any",
+      "room": "entire",
+      "amenities": [
+        "wifi",
+        "ac",
+        "fan",
+        "laundry",
+        "kitchen"
+      ],
+      "by": "walk",
+      "walk": 34,
+      "metro": 6,
+      "shop": 1,
+      "lat": 31.21,
+      "lng": 29.933,
+      "photos": [
+        2,
+        0,
+        1
+      ],
+      "added": "2026-11-21T09:00:00.000Z",
+      "residents": 4,
+      "floor": 4,
+      "elevator": true,
+      "minStay": 3,
+      "internetWater": true,
+      "electricity": "shared",
+      "rules": [
+        "quiet",
+        "cleaning",
+        "noSmoking"
+      ],
+      "governorate": "alex",
+      "district": "smouha",
+      "street": "حي سموحة",
+      "ar": {
+        "title": "شقة كاملة في سموحة قرب جامعة الإسكندرية",
+        "area": "سموحة، الإسكندرية",
+        "address": "سموحة، الإسكندرية · موقع تقريبي",
+        "headline": "قريب من الجامعة",
+        "desc": "شقة كاملة لمجموعة من الأصدقاء في سموحة. المتاح: واي فاي، تكييف، مروحة، غسالة، مطبخ. حوالي 34 دقيقة سيرًا إلى جامعة الإسكندرية. الدور 4.",
+        "stop": "موقف المواصلات"
+      },
+      "en": {
+        "title": "Full apartment in Smouha near Alexandria University",
+        "area": "Smouha, Alexandria",
+        "address": "Smouha, Alexandria · approximate location",
+        "headline": "Close to the university",
+        "desc": "Full apartment for a group of friends in Smouha. Includes Wi-Fi, air conditioning, a fan, a washing machine, a kitchen. About 34 minutes on foot to Alexandria University. Floor 4.",
+        "stop": "Transport stop"
+      }
+    },
+    {
+      "id": "alex-10",
+      "uni": 2,
+      "landlord": 6,
+      "price": 1500,
+      "deposit": 1500,
+      "gender": "men",
+      "room": "shared",
+      "amenities": [
+        "fan",
+        "furnished",
+        "kitchen"
+      ],
+      "by": "walk",
+      "walk": 35,
+      "metro": 7,
+      "shop": 2,
+      "lat": 31.2109,
+      "lng": 29.9341,
+      "photos": [
+        0,
+        1,
+        2
+      ],
+      "added": "2026-11-23T09:00:00.000Z",
+      "residents": 3,
+      "floor": 5,
+      "elevator": true,
+      "minStay": 6,
+      "internetWater": false,
+      "electricity": "included",
+      "rules": [
+        "midnight",
+        "cleaning",
+        "noGuests"
+      ],
+      "governorate": "alex",
+      "district": "smouha",
+      "street": "حي سموحة",
+      "ar": {
+        "title": "سرير في غرفة مشتركة في سموحة قرب جامعة الإسكندرية",
+        "area": "سموحة، الإسكندرية",
+        "address": "سموحة، الإسكندرية · موقع تقريبي",
+        "headline": "قريب من الجامعة",
+        "desc": "سرير في غرفة مشتركة للطلاب في سموحة. المتاح: مروحة، فرش، مطبخ. حوالي 35 دقيقة سيرًا إلى جامعة الإسكندرية. الدور 5.",
+        "stop": "موقف المواصلات"
+      },
+      "en": {
+        "title": "Shared room bed in Smouha near Alexandria University",
+        "area": "Smouha, Alexandria",
+        "address": "Smouha, Alexandria · approximate location",
+        "headline": "Close to the university",
+        "desc": "Shared room bed for male students in Smouha. Includes a fan, furniture, a kitchen. About 35 minutes on foot to Alexandria University. Floor 5.",
+        "stop": "Transport stop"
+      }
+    },
+    {
+      "id": "azh-01",
+      "uni": 3,
+      "landlord": 7,
+      "price": 1500,
+      "deposit": 1500,
+      "gender": "women",
+      "room": "shared",
+      "amenities": [
+        "wifi",
+        "fan",
+        "furnished",
+        "kitchen"
+      ],
+      "by": "walk",
+      "walk": 4,
+      "metro": 4,
+      "shop": 1,
+      "lat": 30.0625,
+      "lng": 31.3375,
+      "photos": [
+        0,
+        1,
+        2
+      ],
+      "added": "2026-11-05T09:00:00.000Z",
+      "residents": 3,
+      "floor": 1,
+      "elevator": false,
+      "minStay": 3,
+      "internetWater": true,
+      "electricity": "included",
+      "rules": [
+        "midnight",
+        "cleaning",
+        "noGuests"
+      ],
+      "governorate": "cairo",
+      "district": "nasr-city",
+      "street": "حي مدينة نصر",
+      "ar": {
+        "title": "سرير في غرفة مشتركة في مدينة نصر قرب جامعة الأزهر",
+        "area": "مدينة نصر، القاهرة",
+        "address": "مدينة نصر، القاهرة · موقع تقريبي",
+        "headline": "قريب من الجامعة",
+        "desc": "سرير في غرفة مشتركة للطالبات في مدينة نصر. المتاح: واي فاي، مروحة، فرش، مطبخ. حوالي 4 دقيقة سيرًا إلى جامعة الأزهر. الدور 1.",
+        "stop": "موقف المواصلات"
+      },
+      "en": {
+        "title": "Shared room bed in Nasr City near Al-Azhar University",
+        "area": "Nasr City, Cairo",
+        "address": "Nasr City, Cairo · approximate location",
+        "headline": "Close to the university",
+        "desc": "Shared room bed for female students in Nasr City. Includes Wi-Fi, a fan, furniture, a kitchen. About 4 minutes on foot to Al-Azhar University. Floor 1.",
+        "stop": "Transport stop"
+      }
+    },
+    {
+      "id": "azh-02",
+      "uni": 3,
+      "landlord": 7,
+      "price": 2800,
+      "deposit": 2800,
+      "gender": "men",
+      "room": "private",
+      "amenities": [
+        "wifi",
+        "ac",
+        "furnished",
+        "kitchen"
+      ],
+      "by": "walk",
+      "walk": 3,
+      "metro": 5,
+      "shop": 2,
+      "lat": 30.0634,
+      "lng": 31.3386,
+      "photos": [
+        1,
+        2,
+        0
+      ],
+      "added": "2026-11-07T09:00:00.000Z",
+      "residents": 3,
+      "floor": 2,
+      "elevator": false,
+      "minStay": 6,
+      "internetWater": true,
+      "electricity": "shared",
+      "rules": [
+        "midnight",
+        "cleaning",
+        "noGuests"
+      ],
+      "governorate": "cairo",
+      "district": "nasr-city",
+      "street": "حي مدينة نصر",
+      "ar": {
+        "title": "غرفة خاصة في مدينة نصر قرب جامعة الأزهر",
+        "area": "مدينة نصر، القاهرة",
+        "address": "مدينة نصر، القاهرة · موقع تقريبي",
+        "headline": "قريب من الجامعة",
+        "desc": "غرفة خاصة للطلاب في مدينة نصر. المتاح: واي فاي، تكييف، فرش، مطبخ. حوالي 3 دقيقة سيرًا إلى جامعة الأزهر. الدور 2.",
+        "stop": "موقف المواصلات"
+      },
+      "en": {
+        "title": "Private room in Nasr City near Al-Azhar University",
+        "area": "Nasr City, Cairo",
+        "address": "Nasr City, Cairo · approximate location",
+        "headline": "Close to the university",
+        "desc": "Private room for male students in Nasr City. Includes Wi-Fi, air conditioning, furniture, a kitchen. About 3 minutes on foot to Al-Azhar University. Floor 2.",
+        "stop": "Transport stop"
+      }
+    },
+    {
+      "id": "azh-03",
+      "uni": 3,
+      "landlord": 7,
+      "price": 3200,
+      "deposit": 3200,
+      "gender": "women",
+      "room": "private",
+      "amenities": [
+        "wifi",
+        "ac",
+        "furnished",
+        "laundry",
+        "kitchen"
+      ],
+      "by": "walk",
+      "walk": 5,
+      "metro": 6,
+      "shop": 3,
+      "lat": 30.0616,
+      "lng": 31.3386,
+      "photos": [
+        2,
+        0,
+        1
+      ],
+      "added": "2026-11-09T09:00:00.000Z",
+      "residents": 3,
+      "floor": 3,
+      "elevator": false,
+      "minStay": 3,
+      "internetWater": true,
+      "electricity": "shared",
+      "rules": [
+        "midnight",
+        "cleaning",
+        "noGuests"
+      ],
+      "governorate": "cairo",
+      "district": "nasr-city",
+      "street": "حي مدينة نصر",
+      "ar": {
+        "title": "غرفة خاصة في مدينة نصر قرب جامعة الأزهر",
+        "area": "مدينة نصر، القاهرة",
+        "address": "مدينة نصر، القاهرة · موقع تقريبي",
+        "headline": "قريب من الجامعة",
+        "desc": "غرفة خاصة للطالبات في مدينة نصر. المتاح: واي فاي، تكييف، فرش، غسالة، مطبخ. حوالي 5 دقيقة سيرًا إلى جامعة الأزهر. الدور 3.",
+        "stop": "موقف المواصلات"
+      },
+      "en": {
+        "title": "Private room in Nasr City near Al-Azhar University",
+        "area": "Nasr City, Cairo",
+        "address": "Nasr City, Cairo · approximate location",
+        "headline": "Close to the university",
+        "desc": "Private room for female students in Nasr City. Includes Wi-Fi, air conditioning, furniture, a washing machine, a kitchen. About 5 minutes on foot to Al-Azhar University. Floor 3.",
+        "stop": "Transport stop"
+      }
+    },
+    {
+      "id": "azh-04",
+      "uni": 3,
+      "landlord": 7,
+      "price": 1800,
+      "deposit": 1800,
+      "gender": "men",
+      "room": "shared",
+      "amenities": [
+        "wifi",
+        "fan",
+        "furnished",
+        "laundry"
+      ],
+      "by": "walk",
+      "walk": 5,
+      "metro": 7,
+      "shop": 4,
+      "lat": 30.0634,
+      "lng": 31.3364,
+      "photos": [
+        0,
+        1,
+        2
+      ],
+      "added": "2026-11-11T09:00:00.000Z",
+      "residents": 3,
+      "floor": 4,
+      "elevator": true,
+      "minStay": 6,
+      "internetWater": true,
+      "electricity": "included",
+      "rules": [
+        "midnight",
+        "cleaning",
+        "noGuests"
+      ],
+      "governorate": "cairo",
+      "district": "nasr-city",
+      "street": "حي مدينة نصر",
+      "ar": {
+        "title": "سرير في غرفة مشتركة في مدينة نصر قرب جامعة الأزهر",
+        "area": "مدينة نصر، القاهرة",
+        "address": "مدينة نصر، القاهرة · موقع تقريبي",
+        "headline": "قريب من الجامعة",
+        "desc": "سرير في غرفة مشتركة للطلاب في مدينة نصر. المتاح: واي فاي، مروحة، فرش، غسالة. حوالي 5 دقيقة سيرًا إلى جامعة الأزهر. الدور 4.",
+        "stop": "موقف المواصلات"
+      },
+      "en": {
+        "title": "Shared room bed in Nasr City near Al-Azhar University",
+        "area": "Nasr City, Cairo",
+        "address": "Nasr City, Cairo · approximate location",
+        "headline": "Close to the university",
+        "desc": "Shared room bed for male students in Nasr City. Includes Wi-Fi, a fan, furniture, a washing machine. About 5 minutes on foot to Al-Azhar University. Floor 4.",
+        "stop": "Transport stop"
+      }
+    },
+    {
+      "id": "azh-05",
+      "uni": 3,
+      "landlord": 7,
+      "price": 6000,
+      "deposit": 6000,
+      "gender": "any",
+      "room": "entire",
+      "amenities": [
+        "wifi",
+        "ac",
+        "furnished",
+        "laundry",
+        "kitchen"
+      ],
+      "by": "walk",
+      "walk": 6,
+      "metro": 8,
+      "shop": 1,
+      "lat": 30.0616,
+      "lng": 31.3364,
+      "photos": [
+        1,
+        2,
+        0
+      ],
+      "added": "2026-11-13T09:00:00.000Z",
+      "residents": 4,
+      "floor": 5,
+      "elevator": true,
+      "minStay": 3,
+      "internetWater": true,
+      "electricity": "shared",
+      "rules": [
+        "quiet",
+        "cleaning",
+        "noSmoking"
+      ],
+      "governorate": "cairo",
+      "district": "nasr-city",
+      "street": "حي مدينة نصر",
+      "ar": {
+        "title": "شقة كاملة في مدينة نصر قرب جامعة الأزهر",
+        "area": "مدينة نصر، القاهرة",
+        "address": "مدينة نصر، القاهرة · موقع تقريبي",
+        "headline": "قريب من الجامعة",
+        "desc": "شقة كاملة لمجموعة من الأصدقاء في مدينة نصر. المتاح: واي فاي، تكييف، فرش، غسالة، مطبخ. حوالي 6 دقيقة سيرًا إلى جامعة الأزهر. الدور 5.",
+        "stop": "موقف المواصلات"
+      },
+      "en": {
+        "title": "Full apartment in Nasr City near Al-Azhar University",
+        "area": "Nasr City, Cairo",
+        "address": "Nasr City, Cairo · approximate location",
+        "headline": "Close to the university",
+        "desc": "Full apartment for a group of friends in Nasr City. Includes Wi-Fi, air conditioning, furniture, a washing machine, a kitchen. About 6 minutes on foot to Al-Azhar University. Floor 5.",
+        "stop": "Transport stop"
+      }
+    },
+    {
+      "id": "azh-06",
+      "uni": 3,
+      "landlord": 7,
+      "price": 2400,
+      "deposit": 2400,
+      "gender": "women",
+      "room": "private",
+      "amenities": [
+        "fan",
+        "furnished",
+        "kitchen"
+      ],
+      "by": "walk",
+      "walk": 3,
+      "metro": 9,
+      "shop": 2,
+      "lat": 30.0643,
+      "lng": 31.3375,
+      "photos": [
+        2,
+        0,
+        1
+      ],
+      "added": "2026-11-15T09:00:00.000Z",
+      "residents": 3,
+      "floor": 1,
+      "elevator": false,
+      "minStay": 6,
+      "internetWater": false,
+      "electricity": "shared",
+      "rules": [
+        "midnight",
+        "cleaning",
+        "noGuests"
+      ],
+      "governorate": "cairo",
+      "district": "nasr-city",
+      "street": "حي مدينة نصر",
+      "ar": {
+        "title": "غرفة خاصة في مدينة نصر قرب جامعة الأزهر",
+        "area": "مدينة نصر، القاهرة",
+        "address": "مدينة نصر، القاهرة · موقع تقريبي",
+        "headline": "قريب من الجامعة",
+        "desc": "غرفة خاصة للطالبات في مدينة نصر. المتاح: مروحة، فرش، مطبخ. حوالي 3 دقيقة سيرًا إلى جامعة الأزهر. الدور 1.",
+        "stop": "موقف المواصلات"
+      },
+      "en": {
+        "title": "Private room in Nasr City near Al-Azhar University",
+        "area": "Nasr City, Cairo",
+        "address": "Nasr City, Cairo · approximate location",
+        "headline": "Close to the university",
+        "desc": "Private room for female students in Nasr City. Includes a fan, furniture, a kitchen. About 3 minutes on foot to Al-Azhar University. Floor 1.",
+        "stop": "Transport stop"
+      }
+    },
+    {
+      "id": "azh-07",
+      "uni": 3,
+      "landlord": 7,
+      "price": 2100,
+      "deposit": 2100,
+      "gender": "women",
+      "room": "shared",
+      "amenities": [
+        "wifi",
+        "ac",
+        "furnished",
+        "laundry",
+        "kitchen"
+      ],
+      "by": "walk",
+      "walk": 3,
+      "metro": 4,
+      "shop": 3,
+      "lat": 30.0625,
+      "lng": 31.3397,
+      "photos": [
+        0,
+        1,
+        2
+      ],
+      "added": "2026-11-17T09:00:00.000Z",
+      "residents": 3,
+      "floor": 2,
+      "elevator": false,
+      "minStay": 3,
+      "internetWater": true,
+      "electricity": "included",
+      "rules": [
+        "midnight",
+        "cleaning",
+        "noGuests"
+      ],
+      "governorate": "cairo",
+      "district": "nasr-city",
+      "street": "حي مدينة نصر",
+      "ar": {
+        "title": "سرير في غرفة مشتركة في مدينة نصر قرب جامعة الأزهر",
+        "area": "مدينة نصر، القاهرة",
+        "address": "مدينة نصر، القاهرة · موقع تقريبي",
+        "headline": "قريب من الجامعة",
+        "desc": "سرير في غرفة مشتركة للطالبات في مدينة نصر. المتاح: واي فاي، تكييف، فرش، غسالة، مطبخ. حوالي 3 دقيقة سيرًا إلى جامعة الأزهر. الدور 2.",
+        "stop": "موقف المواصلات"
+      },
+      "en": {
+        "title": "Shared room bed in Nasr City near Al-Azhar University",
+        "area": "Nasr City, Cairo",
+        "address": "Nasr City, Cairo · approximate location",
+        "headline": "Close to the university",
+        "desc": "Shared room bed for female students in Nasr City. Includes Wi-Fi, air conditioning, furniture, a washing machine, a kitchen. About 3 minutes on foot to Al-Azhar University. Floor 2.",
+        "stop": "Transport stop"
+      }
+    },
+    {
+      "id": "azh-08",
+      "uni": 3,
+      "landlord": 7,
+      "price": 3800,
+      "deposit": 3800,
+      "gender": "men",
+      "room": "private",
+      "amenities": [
+        "wifi",
+        "ac",
+        "fan",
+        "furnished",
+        "laundry",
+        "kitchen"
+      ],
+      "by": "walk",
+      "walk": 7,
+      "metro": 5,
+      "shop": 4,
+      "lat": 30.0607,
+      "lng": 31.3375,
+      "photos": [
+        1,
+        2,
+        0
+      ],
+      "added": "2026-11-19T09:00:00.000Z",
+      "residents": 3,
+      "floor": 3,
+      "elevator": false,
+      "minStay": 6,
+      "internetWater": true,
+      "electricity": "shared",
+      "rules": [
+        "midnight",
+        "cleaning",
+        "noGuests"
+      ],
+      "governorate": "cairo",
+      "district": "nasr-city",
+      "street": "حي مدينة نصر",
+      "ar": {
+        "title": "غرفة خاصة في مدينة نصر قرب جامعة الأزهر",
+        "area": "مدينة نصر، القاهرة",
+        "address": "مدينة نصر، القاهرة · موقع تقريبي",
+        "headline": "قريب من الجامعة",
+        "desc": "غرفة خاصة للطلاب في مدينة نصر. المتاح: واي فاي، تكييف، مروحة، فرش، غسالة، مطبخ. حوالي 7 دقيقة سيرًا إلى جامعة الأزهر. الدور 3.",
+        "stop": "موقف المواصلات"
+      },
+      "en": {
+        "title": "Private room in Nasr City near Al-Azhar University",
+        "area": "Nasr City, Cairo",
+        "address": "Nasr City, Cairo · approximate location",
+        "headline": "Close to the university",
+        "desc": "Private room for male students in Nasr City. Includes Wi-Fi, air conditioning, a fan, furniture, a washing machine, a kitchen. About 7 minutes on foot to Al-Azhar University. Floor 3.",
+        "stop": "Transport stop"
+      }
+    },
+    {
+      "id": "azh-09",
+      "uni": 3,
+      "landlord": 7,
+      "price": 7400,
+      "deposit": 7400,
+      "gender": "any",
+      "room": "entire",
+      "amenities": [
+        "wifi",
+        "ac",
+        "fan",
+        "laundry",
+        "kitchen"
+      ],
+      "by": "walk",
+      "walk": 7,
+      "metro": 6,
+      "shop": 1,
+      "lat": 30.0625,
+      "lng": 31.3353,
+      "photos": [
+        2,
+        0,
+        1
+      ],
+      "added": "2026-11-21T09:00:00.000Z",
+      "residents": 4,
+      "floor": 4,
+      "elevator": true,
+      "minStay": 3,
+      "internetWater": true,
+      "electricity": "shared",
+      "rules": [
+        "quiet",
+        "cleaning",
+        "noSmoking"
+      ],
+      "governorate": "cairo",
+      "district": "nasr-city",
+      "street": "حي مدينة نصر",
+      "ar": {
+        "title": "شقة كاملة في مدينة نصر قرب جامعة الأزهر",
+        "area": "مدينة نصر، القاهرة",
+        "address": "مدينة نصر، القاهرة · موقع تقريبي",
+        "headline": "قريب من الجامعة",
+        "desc": "شقة كاملة لمجموعة من الأصدقاء في مدينة نصر. المتاح: واي فاي، تكييف، مروحة، غسالة، مطبخ. حوالي 7 دقيقة سيرًا إلى جامعة الأزهر. الدور 4.",
+        "stop": "موقف المواصلات"
+      },
+      "en": {
+        "title": "Full apartment in Nasr City near Al-Azhar University",
+        "area": "Nasr City, Cairo",
+        "address": "Nasr City, Cairo · approximate location",
+        "headline": "Close to the university",
+        "desc": "Full apartment for a group of friends in Nasr City. Includes Wi-Fi, air conditioning, a fan, a washing machine, a kitchen. About 7 minutes on foot to Al-Azhar University. Floor 4.",
+        "stop": "Transport stop"
+      }
+    },
+    {
+      "id": "azh-10",
+      "uni": 3,
+      "landlord": 7,
+      "price": 1300,
+      "deposit": 1300,
+      "gender": "men",
+      "room": "shared",
+      "amenities": [
+        "fan",
+        "furnished",
+        "kitchen"
+      ],
+      "by": "walk",
+      "walk": 3,
+      "metro": 7,
+      "shop": 2,
+      "lat": 30.0643,
+      "lng": 31.3397,
+      "photos": [
+        0,
+        1,
+        2
+      ],
+      "added": "2026-11-23T09:00:00.000Z",
+      "residents": 3,
+      "floor": 5,
+      "elevator": true,
+      "minStay": 6,
+      "internetWater": false,
+      "electricity": "included",
+      "rules": [
+        "midnight",
+        "cleaning",
+        "noGuests"
+      ],
+      "governorate": "cairo",
+      "district": "nasr-city",
+      "street": "حي مدينة نصر",
+      "ar": {
+        "title": "سرير في غرفة مشتركة في مدينة نصر قرب جامعة الأزهر",
+        "area": "مدينة نصر، القاهرة",
+        "address": "مدينة نصر، القاهرة · موقع تقريبي",
+        "headline": "قريب من الجامعة",
+        "desc": "سرير في غرفة مشتركة للطلاب في مدينة نصر. المتاح: مروحة، فرش، مطبخ. حوالي 3 دقيقة سيرًا إلى جامعة الأزهر. الدور 5.",
+        "stop": "موقف المواصلات"
+      },
+      "en": {
+        "title": "Shared room bed in Nasr City near Al-Azhar University",
+        "area": "Nasr City, Cairo",
+        "address": "Nasr City, Cairo · approximate location",
+        "headline": "Close to the university",
+        "desc": "Shared room bed for male students in Nasr City. Includes a fan, furniture, a kitchen. About 3 minutes on foot to Al-Azhar University. Floor 5.",
+        "stop": "Transport stop"
+      }
+    },
+    {
+      "id": "mans-01",
+      "uni": 4,
+      "landlord": 8,
+      "price": 1600,
+      "deposit": 1600,
+      "gender": "women",
+      "room": "shared",
+      "amenities": [
+        "wifi",
+        "fan",
+        "furnished",
+        "kitchen"
+      ],
+      "by": "walk",
+      "walk": 6,
+      "metro": 4,
+      "shop": 1,
+      "lat": 31.0405,
+      "lng": 31.356,
+      "photos": [
+        0,
+        1,
+        2
+      ],
+      "added": "2026-11-05T09:00:00.000Z",
+      "residents": 3,
+      "floor": 1,
+      "elevator": false,
+      "minStay": 3,
+      "internetWater": true,
+      "electricity": "included",
+      "rules": [
+        "midnight",
+        "cleaning",
+        "noGuests"
+      ],
+      "governorate": "dakahlia",
+      "district": "university-area",
+      "street": "حي حي الجامعة",
+      "ar": {
+        "title": "سرير في غرفة مشتركة في حي الجامعة قرب جامعة المنصورة",
+        "area": "حي الجامعة، المنصورة",
+        "address": "حي الجامعة، المنصورة · موقع تقريبي",
+        "headline": "قريب من الجامعة",
+        "desc": "سرير في غرفة مشتركة للطالبات في حي الجامعة. المتاح: واي فاي، مروحة، فرش، مطبخ. حوالي 6 دقيقة سيرًا إلى جامعة المنصورة. الدور 1.",
+        "stop": "موقف المواصلات"
+      },
+      "en": {
+        "title": "Shared room bed in University area near Mansoura University",
+        "area": "University area, Mansoura",
+        "address": "University area, Mansoura · approximate location",
+        "headline": "Close to the university",
+        "desc": "Shared room bed for female students in University area. Includes Wi-Fi, a fan, furniture, a kitchen. About 6 minutes on foot to Mansoura University. Floor 1.",
+        "stop": "Transport stop"
+      }
+    },
+    {
+      "id": "mans-02",
+      "uni": 4,
+      "landlord": 8,
+      "price": 2900,
+      "deposit": 2900,
+      "gender": "men",
+      "room": "private",
+      "amenities": [
+        "wifi",
+        "ac",
+        "furnished",
+        "kitchen"
+      ],
+      "by": "walk",
+      "walk": 4,
+      "metro": 5,
+      "shop": 2,
+      "lat": 31.0414,
+      "lng": 31.3571,
+      "photos": [
+        1,
+        2,
+        0
+      ],
+      "added": "2026-11-07T09:00:00.000Z",
+      "residents": 3,
+      "floor": 2,
+      "elevator": false,
+      "minStay": 6,
+      "internetWater": true,
+      "electricity": "shared",
+      "rules": [
+        "midnight",
+        "cleaning",
+        "noGuests"
+      ],
+      "governorate": "dakahlia",
+      "district": "university-area",
+      "street": "حي حي الجامعة",
+      "ar": {
+        "title": "غرفة خاصة في حي الجامعة قرب جامعة المنصورة",
+        "area": "حي الجامعة، المنصورة",
+        "address": "حي الجامعة، المنصورة · موقع تقريبي",
+        "headline": "قريب من الجامعة",
+        "desc": "غرفة خاصة للطلاب في حي الجامعة. المتاح: واي فاي، تكييف، فرش، مطبخ. حوالي 4 دقيقة سيرًا إلى جامعة المنصورة. الدور 2.",
+        "stop": "موقف المواصلات"
+      },
+      "en": {
+        "title": "Private room in University area near Mansoura University",
+        "area": "University area, Mansoura",
+        "address": "University area, Mansoura · approximate location",
+        "headline": "Close to the university",
+        "desc": "Private room for male students in University area. Includes Wi-Fi, air conditioning, furniture, a kitchen. About 4 minutes on foot to Mansoura University. Floor 2.",
+        "stop": "Transport stop"
+      }
+    },
+    {
+      "id": "mans-03",
+      "uni": 4,
+      "landlord": 8,
+      "price": 3300,
+      "deposit": 3300,
+      "gender": "women",
+      "room": "private",
+      "amenities": [
+        "wifi",
+        "ac",
+        "furnished",
+        "laundry",
+        "kitchen"
+      ],
+      "by": "walk",
+      "walk": 7,
+      "metro": 6,
+      "shop": 3,
+      "lat": 31.0396,
+      "lng": 31.3571,
+      "photos": [
+        2,
+        0,
+        1
+      ],
+      "added": "2026-11-09T09:00:00.000Z",
+      "residents": 3,
+      "floor": 3,
+      "elevator": false,
+      "minStay": 3,
+      "internetWater": true,
+      "electricity": "shared",
+      "rules": [
+        "midnight",
+        "cleaning",
+        "noGuests"
+      ],
+      "governorate": "dakahlia",
+      "district": "university-area",
+      "street": "حي حي الجامعة",
+      "ar": {
+        "title": "غرفة خاصة في حي الجامعة قرب جامعة المنصورة",
+        "area": "حي الجامعة، المنصورة",
+        "address": "حي الجامعة، المنصورة · موقع تقريبي",
+        "headline": "قريب من الجامعة",
+        "desc": "غرفة خاصة للطالبات في حي الجامعة. المتاح: واي فاي، تكييف، فرش، غسالة، مطبخ. حوالي 7 دقيقة سيرًا إلى جامعة المنصورة. الدور 3.",
+        "stop": "موقف المواصلات"
+      },
+      "en": {
+        "title": "Private room in University area near Mansoura University",
+        "area": "University area, Mansoura",
+        "address": "University area, Mansoura · approximate location",
+        "headline": "Close to the university",
+        "desc": "Private room for female students in University area. Includes Wi-Fi, air conditioning, furniture, a washing machine, a kitchen. About 7 minutes on foot to Mansoura University. Floor 3.",
+        "stop": "Transport stop"
+      }
+    },
+    {
+      "id": "mans-04",
+      "uni": 4,
+      "landlord": 8,
+      "price": 1900,
+      "deposit": 1900,
+      "gender": "men",
+      "room": "shared",
+      "amenities": [
+        "wifi",
+        "fan",
+        "furnished",
+        "laundry"
+      ],
+      "by": "walk",
+      "walk": 6,
+      "metro": 7,
+      "shop": 4,
+      "lat": 31.0414,
+      "lng": 31.3549,
+      "photos": [
+        0,
+        1,
+        2
+      ],
+      "added": "2026-11-11T09:00:00.000Z",
+      "residents": 3,
+      "floor": 4,
+      "elevator": true,
+      "minStay": 6,
+      "internetWater": true,
+      "electricity": "included",
+      "rules": [
+        "midnight",
+        "cleaning",
+        "noGuests"
+      ],
+      "governorate": "dakahlia",
+      "district": "university-area",
+      "street": "حي حي الجامعة",
+      "ar": {
+        "title": "سرير في غرفة مشتركة في حي الجامعة قرب جامعة المنصورة",
+        "area": "حي الجامعة، المنصورة",
+        "address": "حي الجامعة، المنصورة · موقع تقريبي",
+        "headline": "قريب من الجامعة",
+        "desc": "سرير في غرفة مشتركة للطلاب في حي الجامعة. المتاح: واي فاي، مروحة، فرش، غسالة. حوالي 6 دقيقة سيرًا إلى جامعة المنصورة. الدور 4.",
+        "stop": "موقف المواصلات"
+      },
+      "en": {
+        "title": "Shared room bed in University area near Mansoura University",
+        "area": "University area, Mansoura",
+        "address": "University area, Mansoura · approximate location",
+        "headline": "Close to the university",
+        "desc": "Shared room bed for male students in University area. Includes Wi-Fi, a fan, furniture, a washing machine. About 6 minutes on foot to Mansoura University. Floor 4.",
+        "stop": "Transport stop"
+      }
+    },
+    {
+      "id": "mans-05",
+      "uni": 4,
+      "landlord": 8,
+      "price": 6100,
+      "deposit": 6100,
+      "gender": "any",
+      "room": "entire",
+      "amenities": [
+        "wifi",
+        "ac",
+        "furnished",
+        "laundry",
+        "kitchen"
+      ],
+      "by": "walk",
+      "walk": 9,
+      "metro": 8,
+      "shop": 1,
+      "lat": 31.0396,
+      "lng": 31.3549,
+      "photos": [
+        1,
+        2,
+        0
+      ],
+      "added": "2026-11-13T09:00:00.000Z",
+      "residents": 4,
+      "floor": 5,
+      "elevator": true,
+      "minStay": 3,
+      "internetWater": true,
+      "electricity": "shared",
+      "rules": [
+        "quiet",
+        "cleaning",
+        "noSmoking"
+      ],
+      "governorate": "dakahlia",
+      "district": "university-area",
+      "street": "حي حي الجامعة",
+      "ar": {
+        "title": "شقة كاملة في حي الجامعة قرب جامعة المنصورة",
+        "area": "حي الجامعة، المنصورة",
+        "address": "حي الجامعة، المنصورة · موقع تقريبي",
+        "headline": "قريب من الجامعة",
+        "desc": "شقة كاملة لمجموعة من الأصدقاء في حي الجامعة. المتاح: واي فاي، تكييف، فرش، غسالة، مطبخ. حوالي 9 دقيقة سيرًا إلى جامعة المنصورة. الدور 5.",
+        "stop": "موقف المواصلات"
+      },
+      "en": {
+        "title": "Full apartment in University area near Mansoura University",
+        "area": "University area, Mansoura",
+        "address": "University area, Mansoura · approximate location",
+        "headline": "Close to the university",
+        "desc": "Full apartment for a group of friends in University area. Includes Wi-Fi, air conditioning, furniture, a washing machine, a kitchen. About 9 minutes on foot to Mansoura University. Floor 5.",
+        "stop": "Transport stop"
+      }
+    },
+    {
+      "id": "mans-06",
+      "uni": 4,
+      "landlord": 8,
+      "price": 2500,
+      "deposit": 2500,
+      "gender": "women",
+      "room": "private",
+      "amenities": [
+        "fan",
+        "furnished",
+        "kitchen"
+      ],
+      "by": "walk",
+      "walk": 15,
+      "metro": 9,
+      "shop": 2,
+      "lat": 31.0425,
+      "lng": 31.369,
+      "photos": [
+        2,
+        0,
+        1
+      ],
+      "added": "2026-11-15T09:00:00.000Z",
+      "residents": 3,
+      "floor": 1,
+      "elevator": false,
+      "minStay": 6,
+      "internetWater": false,
+      "electricity": "shared",
+      "rules": [
+        "midnight",
+        "cleaning",
+        "noGuests"
+      ],
+      "governorate": "dakahlia",
+      "district": "toril",
+      "street": "حي توريل",
+      "ar": {
+        "title": "غرفة خاصة في توريل قرب جامعة المنصورة",
+        "area": "توريل، المنصورة",
+        "address": "توريل، المنصورة · موقع تقريبي",
+        "headline": "قريب من الجامعة",
+        "desc": "غرفة خاصة للطالبات في توريل. المتاح: مروحة، فرش، مطبخ. حوالي 15 دقيقة سيرًا إلى جامعة المنصورة. الدور 1.",
+        "stop": "موقف المواصلات"
+      },
+      "en": {
+        "title": "Private room in Toril near Mansoura University",
+        "area": "Toril, Mansoura",
+        "address": "Toril, Mansoura · approximate location",
+        "headline": "Close to the university",
+        "desc": "Private room for female students in Toril. Includes a fan, furniture, a kitchen. About 15 minutes on foot to Mansoura University. Floor 1.",
+        "stop": "Transport stop"
+      }
+    },
+    {
+      "id": "mans-07",
+      "uni": 4,
+      "landlord": 8,
+      "price": 2200,
+      "deposit": 2200,
+      "gender": "women",
+      "room": "shared",
+      "amenities": [
+        "wifi",
+        "ac",
+        "furnished",
+        "laundry",
+        "kitchen"
+      ],
+      "by": "walk",
+      "walk": 17,
+      "metro": 4,
+      "shop": 3,
+      "lat": 31.0434,
+      "lng": 31.3701,
+      "photos": [
+        0,
+        1,
+        2
+      ],
+      "added": "2026-11-17T09:00:00.000Z",
+      "residents": 3,
+      "floor": 2,
+      "elevator": false,
+      "minStay": 3,
+      "internetWater": true,
+      "electricity": "included",
+      "rules": [
+        "midnight",
+        "cleaning",
+        "noGuests"
+      ],
+      "governorate": "dakahlia",
+      "district": "toril",
+      "street": "حي توريل",
+      "ar": {
+        "title": "سرير في غرفة مشتركة في توريل قرب جامعة المنصورة",
+        "area": "توريل، المنصورة",
+        "address": "توريل، المنصورة · موقع تقريبي",
+        "headline": "قريب من الجامعة",
+        "desc": "سرير في غرفة مشتركة للطالبات في توريل. المتاح: واي فاي، تكييف، فرش، غسالة، مطبخ. حوالي 17 دقيقة سيرًا إلى جامعة المنصورة. الدور 2.",
+        "stop": "موقف المواصلات"
+      },
+      "en": {
+        "title": "Shared room bed in Toril near Mansoura University",
+        "area": "Toril, Mansoura",
+        "address": "Toril, Mansoura · approximate location",
+        "headline": "Close to the university",
+        "desc": "Shared room bed for female students in Toril. Includes Wi-Fi, air conditioning, furniture, a washing machine, a kitchen. About 17 minutes on foot to Mansoura University. Floor 2.",
+        "stop": "Transport stop"
+      }
+    },
+    {
+      "id": "mans-08",
+      "uni": 4,
+      "landlord": 8,
+      "price": 3900,
+      "deposit": 3900,
+      "gender": "men",
+      "room": "private",
+      "amenities": [
+        "wifi",
+        "ac",
+        "fan",
+        "furnished",
+        "laundry",
+        "kitchen"
+      ],
+      "by": "walk",
+      "walk": 17,
+      "metro": 5,
+      "shop": 4,
+      "lat": 31.0416,
+      "lng": 31.3701,
+      "photos": [
+        1,
+        2,
+        0
+      ],
+      "added": "2026-11-19T09:00:00.000Z",
+      "residents": 3,
+      "floor": 3,
+      "elevator": false,
+      "minStay": 6,
+      "internetWater": true,
+      "electricity": "shared",
+      "rules": [
+        "midnight",
+        "cleaning",
+        "noGuests"
+      ],
+      "governorate": "dakahlia",
+      "district": "toril",
+      "street": "حي توريل",
+      "ar": {
+        "title": "غرفة خاصة في توريل قرب جامعة المنصورة",
+        "area": "توريل، المنصورة",
+        "address": "توريل، المنصورة · موقع تقريبي",
+        "headline": "قريب من الجامعة",
+        "desc": "غرفة خاصة للطلاب في توريل. المتاح: واي فاي، تكييف، مروحة، فرش، غسالة، مطبخ. حوالي 17 دقيقة سيرًا إلى جامعة المنصورة. الدور 3.",
+        "stop": "موقف المواصلات"
+      },
+      "en": {
+        "title": "Private room in Toril near Mansoura University",
+        "area": "Toril, Mansoura",
+        "address": "Toril, Mansoura · approximate location",
+        "headline": "Close to the university",
+        "desc": "Private room for male students in Toril. Includes Wi-Fi, air conditioning, a fan, furniture, a washing machine, a kitchen. About 17 minutes on foot to Mansoura University. Floor 3.",
+        "stop": "Transport stop"
+      }
+    },
+    {
+      "id": "mans-09",
+      "uni": 4,
+      "landlord": 8,
+      "price": 7500,
+      "deposit": 7500,
+      "gender": "any",
+      "room": "entire",
+      "amenities": [
+        "wifi",
+        "ac",
+        "fan",
+        "laundry",
+        "kitchen"
+      ],
+      "by": "walk",
+      "walk": 26,
+      "metro": 6,
+      "shop": 1,
+      "lat": 31.04,
+      "lng": 31.376,
+      "photos": [
+        2,
+        0,
+        1
+      ],
+      "added": "2026-11-21T09:00:00.000Z",
+      "residents": 4,
+      "floor": 4,
+      "elevator": true,
+      "minStay": 3,
+      "internetWater": true,
+      "electricity": "shared",
+      "rules": [
+        "quiet",
+        "cleaning",
+        "noSmoking"
+      ],
+      "governorate": "dakahlia",
+      "district": "mansoura-center",
+      "street": "حي وسط المنصورة",
+      "ar": {
+        "title": "شقة كاملة في وسط المنصورة قرب جامعة المنصورة",
+        "area": "وسط المنصورة، المنصورة",
+        "address": "وسط المنصورة، المنصورة · موقع تقريبي",
+        "headline": "قريب من الجامعة",
+        "desc": "شقة كاملة لمجموعة من الأصدقاء في وسط المنصورة. المتاح: واي فاي، تكييف، مروحة، غسالة، مطبخ. حوالي 26 دقيقة سيرًا إلى جامعة المنصورة. الدور 4.",
+        "stop": "موقف المواصلات"
+      },
+      "en": {
+        "title": "Full apartment in Mansoura center near Mansoura University",
+        "area": "Mansoura center, Mansoura",
+        "address": "Mansoura center, Mansoura · approximate location",
+        "headline": "Close to the university",
+        "desc": "Full apartment for a group of friends in Mansoura center. Includes Wi-Fi, air conditioning, a fan, a washing machine, a kitchen. About 26 minutes on foot to Mansoura University. Floor 4.",
+        "stop": "Transport stop"
+      }
+    },
+    {
+      "id": "mans-10",
+      "uni": 4,
+      "landlord": 8,
+      "price": 1400,
+      "deposit": 1400,
+      "gender": "men",
+      "room": "shared",
+      "amenities": [
+        "fan",
+        "furnished",
+        "kitchen"
+      ],
+      "by": "walk",
+      "walk": 27,
+      "metro": 7,
+      "shop": 2,
+      "lat": 31.0409,
+      "lng": 31.3771,
+      "photos": [
+        0,
+        1,
+        2
+      ],
+      "added": "2026-11-23T09:00:00.000Z",
+      "residents": 3,
+      "floor": 5,
+      "elevator": true,
+      "minStay": 6,
+      "internetWater": false,
+      "electricity": "included",
+      "rules": [
+        "midnight",
+        "cleaning",
+        "noGuests"
+      ],
+      "governorate": "dakahlia",
+      "district": "mansoura-center",
+      "street": "حي وسط المنصورة",
+      "ar": {
+        "title": "سرير في غرفة مشتركة في وسط المنصورة قرب جامعة المنصورة",
+        "area": "وسط المنصورة، المنصورة",
+        "address": "وسط المنصورة، المنصورة · موقع تقريبي",
+        "headline": "قريب من الجامعة",
+        "desc": "سرير في غرفة مشتركة للطلاب في وسط المنصورة. المتاح: مروحة، فرش، مطبخ. حوالي 27 دقيقة سيرًا إلى جامعة المنصورة. الدور 5.",
+        "stop": "موقف المواصلات"
+      },
+      "en": {
+        "title": "Shared room bed in Mansoura center near Mansoura University",
+        "area": "Mansoura center, Mansoura",
+        "address": "Mansoura center, Mansoura · approximate location",
+        "headline": "Close to the university",
+        "desc": "Shared room bed for male students in Mansoura center. Includes a fan, furniture, a kitchen. About 27 minutes on foot to Mansoura University. Floor 5.",
+        "stop": "Transport stop"
+      }
+    }
+  ],
+  "people": [
+    {
+      "id": "mariam",
+      "age": 21,
+      "university": 5,
+      "year": 2,
+      "group": "women",
+      "budget": 3500,
+      "options": [
+        0,
+        1,
+        2
+      ],
+      "img": "mariam",
+      "since": "2026-03-01T00:00:00.000Z",
+      "ar": {
+        "name": "مريم عادل",
+        "field": "صيدلة",
+        "city": "الجيزة",
+        "bio": "أبحث عن بيت هادئ وشريكة سكن ودودة ومكان مناسب للمذاكرة. القهوة المشتركة ميزة إضافية."
+      },
+      "en": {
+        "name": "Mariam Adel",
+        "field": "Pharmacy",
+        "city": "Giza",
+        "bio": "Looking for a quiet home, a friendly roommate and a good place to study. Shared coffee is a bonus."
+      }
+    },
+    {
+      "id": "nour",
+      "age": 20,
+      "university": 5,
+      "year": 1,
+      "group": "women",
+      "budget": 3000,
+      "options": [
+        0,
+        3,
+        7
+      ],
+      "img": "nour",
+      "since": "2026-05-01T00:00:00.000Z",
+      "ar": {
+        "name": "نور حسن",
+        "field": "الهندسة",
+        "city": "القاهرة",
+        "bio": "أحب البيت المرتب والتعاون في أمور المنزل. أذاكر في الصباح وأرحب بسهرة هادئة في نهاية الأسبوع."
+      },
+      "en": {
+        "name": "Nour Hassan",
+        "field": "Engineering",
+        "city": "Cairo",
+        "bio": "I like a tidy home where everyone helps out. I study in the mornings and enjoy a calm weekend evening."
+      }
+    },
+    {
+      "id": "youssef",
+      "age": 22,
+      "university": 5,
+      "year": 3,
+      "group": "men",
+      "budget": 2500,
+      "options": [
+        0,
+        6,
+        4
+      ],
+      "img": "",
+      "since": "2026-02-01T00:00:00.000Z",
+      "ar": {
+        "name": "يوسف خالد",
+        "field": "إدارة الأعمال",
+        "city": "الإسكندرية",
+        "bio": "اجتماعي وأحب الطبخ مع زملاء السكن. أسهر قليلًا لكنني أحترم ساعات الهدوء."
+      },
+      "en": {
+        "name": "Youssef Khaled",
+        "field": "Business",
+        "city": "Alexandria",
+        "bio": "Social, and I love cooking with housemates. I stay up a little late but I respect quiet hours."
+      }
+    },
+    {
+      "id": "ahmed",
+      "age": 23,
+      "university": 5,
+      "year": 3,
+      "group": "men",
+      "budget": 2000,
+      "options": [
+        1,
+        2,
+        7
+      ],
+      "img": "",
+      "since": "2026-06-01T00:00:00.000Z",
+      "ar": {
+        "name": "أحمد سمير",
+        "field": "الحقوق",
+        "city": "القاهرة",
+        "bio": "طالب جاد أذاكر في البيت أغلب الوقت. أفضّل سكنًا هادئًا قريبًا من الجامعة."
+      },
+      "en": {
+        "name": "Ahmed Samir",
+        "field": "Law",
+        "city": "Cairo",
+        "bio": "A serious student who studies at home most of the time. I prefer a calm place close to campus."
+      }
+    },
+    {
+      "id": "salma",
+      "age": 19,
+      "university": 5,
+      "year": 0,
+      "group": "women",
+      "budget": 2800,
+      "options": [
+        0,
+        2,
+        3,
+        7
+      ],
+      "img": "",
+      "since": "2026-08-01T00:00:00.000Z",
+      "ar": {
+        "name": "سلمى إبراهيم",
+        "field": "الطب",
+        "city": "المنصورة",
+        "bio": "أحتاج مكانًا هادئًا للمذاكرة الطويلة. أحب النظام والنظافة في المساحات المشتركة."
+      },
+      "en": {
+        "name": "Salma Ibrahim",
+        "field": "Medicine",
+        "city": "Mansoura",
+        "bio": "I need a quiet place for long study sessions. I care about order and cleanliness in shared spaces."
+      }
+    },
+    {
+      "id": "omar",
+      "age": 24,
+      "university": 5,
+      "year": 4,
+      "group": "men",
+      "budget": 3200,
+      "options": [
+        0,
+        4,
+        6,
+        5
+      ],
+      "img": "",
+      "since": "2026-01-01T00:00:00.000Z",
+      "ar": {
+        "name": "عمر فاروق",
+        "field": "علوم الحاسب",
+        "city": "القاهرة",
+        "bio": "أعمل على مشروع التخرج وأسهر أحيانًا. أحب الحيوانات الأليفة وأبحث عن شريك سكن متفاهم."
+      },
+      "en": {
+        "name": "Omar Farouk",
+        "field": "Computer Science",
+        "city": "Cairo",
+        "bio": "Working on my graduation project and sometimes up late. I love pets and I’m looking for an easy-going roommate."
+      }
+    },
+    {
+      "id": "layla",
+      "age": 22,
+      "university": 5,
+      "year": 3,
+      "group": "women",
+      "budget": 4200,
+      "options": [
+        0,
+        3,
+        7,
+        2
+      ],
+      "img": "",
+      "since": "2025-11-01T00:00:00.000Z",
+      "ar": {
+        "name": "ليلى مصطفى",
+        "field": "العمارة",
+        "city": "الجيزة",
+        "bio": "أحب الأماكن الهادئة والبيت المرتب. أبحث عن شريكة سكن تحترم الخصوصية وتحب التعاون."
+      },
+      "en": {
+        "name": "Layla Mostafa",
+        "field": "Architecture",
+        "city": "Giza",
+        "bio": "I love calm places and a tidy home. Looking for a roommate who respects privacy and likes to cooperate."
+      }
+    },
+    {
+      "id": "karim",
+      "age": 21,
+      "university": 5,
+      "year": 2,
+      "group": "men",
+      "budget": 3600,
+      "options": [
+        5,
+        6,
+        4
+      ],
+      "img": "",
+      "since": "2026-09-01T00:00:00.000Z",
+      "ar": {
+        "name": "كريم نبيل",
+        "field": "طب الأسنان",
+        "city": "القاهرة",
+        "bio": "اجتماعي ومحب للحيوانات الأليفة. أبحث عن بيت فيه حيوية وشريك سكن متفاهم."
+      },
+      "en": {
+        "name": "Karim Nabil",
+        "field": "Dentistry",
+        "city": "Cairo",
+        "bio": "Social and a pet lover. I’m looking for a lively home and an easy-going roommate."
+      }
+    },
+    {
+      "id": "roma",
+      "age": 21,
+      "university": 5,
+      "year": 3,
+      "group": "women",
+      "budget": 3000,
+      "options": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "img": "",
+      "since": "2026-12-14T00:00:00.000Z",
+      "ar": {
+        "name": "مريم مصطفى محمود سالم",
+        "field": "هندسة الحاسبات والنظم",
+        "city": "القاهرة",
+        "bio": "طالبة في السنة الرابعة بكلية الهندسة، جامعة العاصمة. أبحث عن بيت هادئ وشريكة سكن ودودة."
+      },
+      "en": {
+        "name": "Mariam Mostafa Mahmoud Salem",
+        "field": "Computers and Systems Engineering",
+        "city": "Cairo",
+        "bio": "Fourth-year engineering student at Capital University. Looking for a quiet home and a friendly roommate."
+      }
+    },
+    {
+      "id": "batol",
+      "age": 21,
+      "university": 5,
+      "year": 3,
+      "group": "women",
+      "budget": 3000,
+      "options": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "img": "",
+      "since": "2026-12-14T00:00:00.000Z",
+      "ar": {
+        "name": "بتول محمد",
+        "field": "هندسة الحاسبات والنظم",
+        "city": "القاهرة",
+        "bio": "طالبة في السنة الرابعة بكلية الهندسة، جامعة العاصمة. أبحث عن بيت هادئ وشريكة سكن ودودة."
+      },
+      "en": {
+        "name": "Batol Mohamed",
+        "field": "Computers and Systems Engineering",
+        "city": "Cairo",
+        "bio": "Fourth-year engineering student at Capital University. Looking for a quiet home and a friendly roommate."
+      }
+    }
+  ]
+}
