@@ -1,0 +1,30 @@
+services:
+  - type: web
+    name: mo5tareb
+    runtime: node
+    plan: free
+    region: frankfurt
+    buildCommand: npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: "24.22.1"
+      - key: NODE_ENV
+        value: production
+      - key: SERVE_FRONTEND
+        value: "yes"
+      - key: TRUST_PROXY
+        value: "1"
+      - key: JWT_SECRET
+        generateValue: true
+      - key: DEMO_MODE
+        value: "yes"
+      - key: VITE_DEMO_MODE
+        value: "yes"
+      - key: ADMIN_EMAIL
+        value: admin@mo5tareb.com
+      - key: ADMIN_PASSWORD
+        generateValue: true
+      - key: SAMPLE_PASSWORD
+        generateValue: true

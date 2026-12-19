@@ -1,7 +1,9 @@
 node_modules/
 dist/
 .env
-data/
-uploads/
+/data/
+/uploads/
+/mo5tareb-backend/data/
+/mo5tareb-backend/uploads/
 *.db
 *.db-*

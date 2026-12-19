@@ -1,0 +1,11 @@
+{
+  "name": "mo5tareb-deploy",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {"node": ">=22.13 <25"},
+  "scripts": {
+    "build": "npm ci --prefix Mo5tareb-main --include=dev && npm run --prefix Mo5tareb-main build && npm ci --prefix mo5tareb-backend --omit=dev",
+    "start": "npm run --prefix mo5tareb-backend start",
+    "test": "npm run --prefix mo5tareb-backend test"
+  }
+}
