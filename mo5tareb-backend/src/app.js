@@ -1,3 +1,5 @@
+import fs from "node:fs";
+import path from "node:path";
 import cors from "cors";
 import express from "express";
 import helmet from "helmet";
@@ -21,7 +23,32 @@ export function createApp(db) {
   if (process.env.TRUST_PROXY) app.set("trust proxy", Number(process.env.TRUST_PROXY) || process.env.TRUST_PROXY); // set when behind nginx / a load balancer
 
   // The photos are shown by the front end on another origin, so they must be allowed to load cross-origin.
-  app.use(helmet({ crossOriginResourcePolicy: { policy: "cross-origin" } }));
+  const browserCsp = config.frontendDist ? {
+    directives: {
+      "img-src": ["'self'", "data:", "blob:", "https://tile.openstreetmap.org"],
+      "font-src": ["'self'", "data:", "https://fonts.gstatic.com"],
+      "style-src": ["'self'", "'unsafe-inline'", "https://fonts.googleapis.com"],
+      "frame-src": ["'self'", "blob:", "https://maps.google.com", "https://www.google.com"],
+      "connect-src": ["'self'"],
+    },
+  } : undefined;
+  app.use(helmet({
+    crossOriginResourcePolicy: { policy: "cross-origin" },
+    ...(browserCsp ? { contentSecurityPolicy: browserCsp } : {}),
+  }));
+  // Only the Vite build is public. API routes, private documents, .env and source
+  // code are never served by this static middleware.
+  if (config.frontendDist) {
+    if (!fs.existsSync(path.join(config.frontendDist, "index.html"))) {
+      throw new Error("Frontend build not found. Run npm run build from the repository root.");
+    }
+    const frontend = express.static(config.frontendDist, { dotfiles: "ignore" });
+    app.use((req, res, next) => {
+      if (/^\/(api|uploads)(\/|$)/i.test(req.path)) return next();
+      if (req.path === "/" || req.path === "/index.html") res.setHeader("Cache-Control", "no-cache");
+      return frontend(req, res, next);
+    });
+  }
   app.use(cors({
     origin(origin, cb) { cb(null, !origin || config.corsOrigins.includes(origin)); }, // no Origin header = curl / server-to-server
     methods: ["GET", "POST", "PUT", "PATCH", "DELETE"], allowedHeaders: ["Content-Type", "Authorization", "Accept-Language"], maxAge: 600,

@@ -3,8 +3,10 @@ import { openDb } from "./db/index.js";
 import { createApp } from "./app.js";
 import { expireListings } from "./services/listings.js";
 import { aiStatus } from "./services/aiPrecheck.js";
+import { prepareDemo } from "./db/prepare-demo.js";
 
 const db = openDb();
+if (process.env.DEMO_MODE === "yes") await prepareDemo(db);
 const app = createApp(db);
 
 // Listings older than 2 months (60 days) go offline. Checked now and every hour.

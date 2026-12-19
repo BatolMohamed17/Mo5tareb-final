@@ -5,6 +5,9 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const env = process.env;
 const isProd = env.NODE_ENV === "production";
 const port = Number(env.PORT || 4000);
+// Render supplies its public HTTPS URL; local and split-service setups still work.
+const renderUrl = (env.RENDER_EXTERNAL_URL || "").replace(/\/$/, "");
+const frontendDist = env.SERVE_FRONTEND === "yes" ? path.resolve(root, "../Mo5tareb-main/dist") : null;
 
 if (isProd && (!env.JWT_SECRET || env.JWT_SECRET.length < 32)) {
   throw new Error("JWT_SECRET must be set to at least 32 characters in production.");
@@ -14,12 +17,13 @@ export const config = {
   isProd,
   port,
   root,
+  frontendDist,
   jwtSecret: env.JWT_SECRET || "dev-only-secret-do-not-use-in-production",
-  corsOrigins: (env.CORS_ORIGINS || "http://localhost:5173").split(",").map((s) => s.trim()).filter(Boolean),
+  corsOrigins: (env.CORS_ORIGINS || renderUrl || "http://localhost:5173").split(",").map((s) => s.trim()).filter(Boolean),
   dbPath: env.DB_PATH || path.join(root, "data", "mo5tareb.db"),
   uploadDir: env.UPLOAD_DIR || path.join(root, "uploads"),
-  publicUrl: (env.PUBLIC_URL || `http://localhost:${port}`).replace(/\/$/, ""),
-  appUrl: (env.APP_URL || "http://localhost:5173").replace(/\/$/, ""),
+  publicUrl: (env.PUBLIC_URL || renderUrl || `http://localhost:${port}`).replace(/\/$/, ""),
+  appUrl: (env.APP_URL || renderUrl || "http://localhost:5173").replace(/\/$/, ""),
   smtpUrl: env.SMTP_URL || "",
   mailFrom: env.MAIL_FROM || "Mo5tareb <no-reply@mo5tareb.com>",
   supportEmail: env.SUPPORT_EMAIL || "support@mo5tareb.com",
